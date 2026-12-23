@@ -365,6 +365,27 @@ class PublishSamalTests(unittest.TestCase):
         self.assertIn("대기 원고 57편", p.stdout)
         self.assertNotIn("FAIL", p.stdout)
 
+    def test_14_mark_published_marks_external_publish(self):
+        # 브라우저 scheduled-action 이 이미 올린 슬롯을 queue/used_links 에 반영
+        cmd = [sys.executable, os.path.join(self.app, "scripts", "mark_published.py"),
+               "--id", "2026-12-23-1130",
+               "--post-url", "https://www.threads.com/@samal_lab/post/EXT1",
+               "--reply-url", "https://www.threads.com/@samal_lab/post/EXT2",
+               "--link-code", "jHE57c8bW8"]
+        r = subprocess.run(cmd, capture_output=True, text=True, cwd=self.app, timeout=60)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        it = self._item(self._queue(), "2026-12-23-1130")
+        self.assertEqual(it["status"], "published")
+        self.assertEqual(it["permalink"], "https://www.threads.com/@samal_lab/post/EXT1")
+        self.assertEqual(it["publish_channel"], "external")
+        self.assertIn("jHE57c8bW8", self._used()["links"])
+        links = {l["code"]: l for l in self._links()["links"]}
+        self.assertEqual(links["jHE57c8bW8"]["status"], "used")
+        # 그 다음 실행(11:30)은 다음 슬롯이 아직 아니므로 아무것도 발행하지 않는다
+        p = self._run(["--now", "2026-12-23T11:35:00+09:00"])
+        self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+        self.assertEqual(self.server.calls, [])
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

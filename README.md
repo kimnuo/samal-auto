@@ -42,6 +42,7 @@
 samal-auto/
 ├─ scripts/
 │  ├─ publish_samal.py         # 발행 파이프라인 본체 (Threads Graph API)
+│  ├─ mark_published.py        # 브라우저 등 외부에서 이미 발행한 슬롯을 queue/used_links 에 반영
 │  └─ test_publish_samal.py    # 모의 Threads API 서버 테스트 (unittest)
 ├─ data/
 │  ├─ queue.json               # 발행 대기열 57편 (12/23 11:30~21:00 · 12/24~12/28)
@@ -83,7 +84,16 @@ GitHub 웹에서 **딱 한 번** 아래 파일을 만드세요.
 
 - **Actions → samal-auto → Run workflow** → `dry_run` 을 체크하고 실행하면 API 호출·커밋 없이 "선택될 원고 · 최종 본문 · 첫 댓글"만 로그에 출력합니다.
 - 문제없으면 `dry_run` 체크를 풀고 한 번 실행해 실제 발행을 확인합니다. (그 다음부터는 스케줄이 매일 10회 자동 실행)
-- ⚠️ **기존 `scheduled-actions/🧵-스레드-정기-발행` (브라우저 자동 발행)과 동시에 켜 두면 같은 슬롯에 두 번 발행될 수 있습니다.** 이 워크플로를 켜기 전에 기존 스케줄을 멈추고, 그때까지 브라우저로 이미 발행된 슬롯은 `data/queue.json`에서 `status: "published"`로 바꿔 주세요(이미 쓴 링크는 `state/used_links.json`에 추가).
+- ⚠️ **기존 `scheduled-actions/🧵-스레드-정기-발행` (브라우저 자동 발행)과 동시에 켜 두면 같은 슬롯에 두 번 발행될 수 있습니다.** 이 워크플로를 켜기 전에 기존 스케줄을 멈추고, 그때까지 브라우저로 이미 발행된 슬롯은 아래처럼 `published`로 반영해 주세요.
+
+```bash
+# 브라우저 발행이 이미 올린 슬롯을 queue.json·used_links.json 에 반영 (중복 발행 방지)
+python3 scripts/mark_published.py --id 2026-12-23-1130 \
+  --post-url https://www.threads.com/@samal_lab/post/XXXX \
+  --reply-url https://www.threads.com/@samal_lab/post/YYYY \
+  --link-code jHE57c8bW8     # 실제로 쓴 쿠팡 링크 코드(교체했다면 그 코드). 생략 시 원고 링크 코드 사용
+# --id 대신 --date 2026-12-23 --slot 11:30 으로 지정해도 됩니다.
+```
 
 ## 스케줄 (UTC → KST 검산)
 
@@ -173,6 +183,9 @@ python3 scripts/publish_samal.py --dry-run --item 2026-12-24-0830
 
 # 모의 Threads API 서버 테스트 (실제 API·실제 data/ 건드리지 않음)
 python3 scripts/test_publish_samal.py -v
+
+# 외부(브라우저) 발행분 반영
+python3 scripts/mark_published.py --id 2026-12-23-1130 --post-url https://www.threads.com/@samal_lab/post/XXXX
 ```
 
 `publish_samal.py` 옵션: `--dry-run` · `--item <id>` · `--now <ISO>` · `--check`.
