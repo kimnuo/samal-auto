@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-23T19:01:34+09:00",
+  "updated_at": "2026-12-23T21:01:45+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -304,6 +304,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhSXYgslltM",
       "queue_id": "2026-12-23-1900",
       "title": "2026-12-23 19:00 · 이브 전날 밤 10분 세팅",
+      "source": "publish_samal.py"
+    },
+    "jEBxE1JGpM": {
+      "url": "https://link.coupang.com/a/jEBxE1JGpM",
+      "label": "계림바스 기획전 (~12/30)",
+      "used_at": "2026-12-23T21:01:45+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSlH5ukTud",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhSlJO_kcEg",
+      "queue_id": "2026-12-23-2100",
+      "title": "2026-12-23 21:00 · 연말 대청소는 욕실부터",
       "source": "publish_samal.py"
     }
   }

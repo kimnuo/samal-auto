@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-23T19:01:34+09:00",
+  "updated_at": "2026-12-23T21:01:45+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -36,10 +36,13 @@
       "label": "계림바스 기획전 (~12/30)",
       "category": "bath",
       "event_id": null,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "needs_landing_check": true,
-      "note": "R02 기획전 미사용. 카테고리 표기가 '가전디지털'이라 랜딩 상품이 욕실용품인지 확인 필요(notes.md [가정])"
+      "note": "R02 기획전 미사용. 카테고리 표기가 '가전디지털'이라 랜딩 상품이 욕실용품인지 확인 필요(notes.md [가정])",
+      "used_at": "2026-12-23T21:01:45+09:00",
+      "used_in": "2026-12-23-2100",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSlH5ukTud"
     },
     {
       "code": "jGGKBLjFOS",

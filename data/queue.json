@@ -233,8 +233,20 @@
       "link_codes": [
         "jEBxE1JGpM"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179",
+      "published_at": "2026-12-23T12:01:35Z",
+      "published_at_kst": "2026-12-23T21:01:35+09:00",
+      "post_id": "18111674327133003",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhSlH5ukTud",
+      "text_chars": 131,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "계림바스 기획전 (~12/30) 👇 https://link.coupang.com/a/jEBxE1JGpM",
+      "link_codes_used": [
+        "jEBxE1JGpM"
+      ],
+      "reply_post_id": "17922390705521078",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhSlJO_kcEg"
     },
     {
       "id": "2026-12-24-0700",
