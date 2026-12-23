@@ -280,9 +280,13 @@
       "link_codes": [
         "jHFevgoDdc"
       ],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907192.237819",
-      "note": "QA 링크 교체표: jHFevgoDdc 배정"
+      "note": "QA 링크 교체표: jHFevgoDdc 배정",
+      "published_at": "2026-12-24T08:33:00+09:00",
+      "published_via": "browser_fallback",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhT0MTvAGcZ",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhT0Qz-gLl8"
     },
     {
       "id": "2026-12-24-1000",
