@@ -91,8 +91,27 @@
         "jEBv033cyW",
         "jEBjonZ0XB"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179",
+      "published_at": "2026-12-23T05:30:46Z",
+      "published_at_kst": "2026-12-23T14:30:46+09:00",
+      "post_id": "18166312381500820",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhR4ZmHlpRM",
+      "text_chars": 148,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "원모어 프로젝트 (~12/24) 👇 https://link.coupang.com/a/jEBv033cyW · 도서/문구, 책 한잔 👇 https://link.coupang.com/a/jHE9QlMEiy",
+      "link_codes_used": [
+        "jEBv033cyW",
+        "jHE9QlMEiy"
+      ],
+      "link_replacements": [
+        {
+          "dropped": "jEBjonZ0XB",
+          "with": "jHE9QlMEiy"
+        }
+      ],
+      "reply_post_id": "17890693446506274",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhR4arHFit2"
     },
     {
       "id": "2026-12-23-1600",

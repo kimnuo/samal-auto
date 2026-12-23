@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-23T13:01:38+09:00",
+  "updated_at": "2026-12-23T14:30:57+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -22,10 +22,13 @@
       "label": "원모어 프로젝트 (도서·완구, ~12/24)",
       "category": "books",
       "event_id": null,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "needs_landing_check": false,
-      "note": "R02 기획전 미사용 · 12/23 14:30·12/24 14:30 원고 지정. 기획전 종료 12/24"
+      "note": "R02 기획전 미사용 · 12/23 14:30·12/24 14:30 원고 지정. 기획전 종료 12/24",
+      "used_at": "2026-12-23T14:30:57+09:00",
+      "used_in": "2026-12-23-1430",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhR4ZmHlpRM"
     },
     {
       "code": "jEBxE1JGpM",
@@ -77,10 +80,13 @@
       "label": "도서/문구, 책 한잔",
       "category": "books",
       "event_id": 2339,
-      "status": "available",
+      "status": "used",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #2 · 12/26 07:00 QA 배정"
+      "note": "R06 A안 #2 · 12/26 07:00 QA 배정",
+      "used_at": "2026-12-23T14:30:57+09:00",
+      "used_in": "2026-12-23-1430",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhR4ZmHlpRM"
     },
     {
       "code": "jHFfxAfbBA",
