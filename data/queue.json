@@ -126,8 +126,26 @@
       "link_codes": [
         "jEBmfGRnz2"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179",
+      "published_at": "2026-12-23T07:01:21Z",
+      "published_at_kst": "2026-12-23T16:01:21+09:00",
+      "post_id": "18392668966234130",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhSCxF7G9An",
+      "text_chars": 144,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "🎁 선물 추천기 https://kimnuo.github.io/ · 유아&어린이 전집 (상시) 👇 https://link.coupang.com/a/jGGKBLjFOS",
+      "link_codes_used": [
+        "jGGKBLjFOS"
+      ],
+      "link_replacements": [
+        {
+          "dropped": "jEBmfGRnz2",
+          "with": "jGGKBLjFOS"
+        }
+      ],
+      "reply_post_id": "18136325179876917",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhSCyN8G6Pp"
     },
     {
       "id": "2026-12-23-1730",

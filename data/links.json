@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-23T14:30:57+09:00",
+  "updated_at": "2026-12-23T16:01:33+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -47,10 +47,13 @@
       "label": "유아&어린이 전집 (상시)",
       "category": "kids",
       "event_id": null,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "needs_landing_check": false,
-      "note": "R02 기획전 미사용 (상시, 신규) · 12/24 17:30 QA 배정"
+      "note": "R02 기획전 미사용 (상시, 신규) · 12/24 17:30 QA 배정",
+      "used_at": "2026-12-23T16:01:33+09:00",
+      "used_in": "2026-12-23-1600",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSCxF7G9An"
     },
     {
       "code": "jGPgeexlWS",
