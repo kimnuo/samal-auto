@@ -24,8 +24,30 @@
         "jEBvviGd7k",
         "jEBwzv8yEm"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179",
+      "published_at": "2026-12-23T02:31:20Z",
+      "published_at_kst": "2026-12-23T11:31:20+09:00",
+      "post_id": "18104270015463677",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhRj16Akd28",
+      "text_chars": 171,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "로봇청소기 셀렉트샵 👇 https://link.coupang.com/a/jHE57c8bW8",
+      "link_codes_used": [
+        "jHE57c8bW8"
+      ],
+      "link_replacements": [
+        {
+          "dropped": "jEBvviGd7k",
+          "with": "jHE57c8bW8"
+        },
+        {
+          "dropped": "jEBwzv8yEm",
+          "with": "jHE57c8bW8"
+        }
+      ],
+      "reply_post_id": "17885493804544534",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhRj4jbkaA4"
     },
     {
       "id": "2026-12-23-1300",

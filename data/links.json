@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-23T11:05:00+09:00",
+  "updated_at": "2026-12-23T11:31:29+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -195,10 +195,13 @@
       "label": "로봇청소기 셀렉트샵",
       "category": "appliance",
       "event_id": 3243,
-      "status": "available",
+      "status": "used",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #6 · 12/25 17:30 QA 배정"
+      "note": "R06 A안 #6 · 12/25 17:30 QA 배정",
+      "used_at": "2026-12-23T11:31:29+09:00",
+      "used_in": "2026-12-23-1130",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhRj16Akd28"
     },
     {
       "code": "jHE64Oigrl",
