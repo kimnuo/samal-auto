@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-23T16:01:33+09:00",
+  "updated_at": "2026-12-23T17:31:32+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -284,6 +284,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhSCyN8G6Pp",
       "queue_id": "2026-12-23-1600",
       "title": "2026-12-23 16:00 · 선물 추천기 리마인드",
+      "source": "publish_samal.py"
+    },
+    "jHE64Oigrl": {
+      "url": "https://link.coupang.com/a/jHE64Oigrl",
+      "label": "AI가전 모음전",
+      "used_at": "2026-12-23T17:31:32+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSNEKBliqu",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhSNFXLlv6k",
+      "queue_id": "2026-12-23-1730",
+      "title": "2026-12-23 17:30 · 새해 노트북, 학생 vs 직장인",
       "source": "publish_samal.py"
     }
   }

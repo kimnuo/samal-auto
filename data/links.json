@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-23T16:01:33+09:00",
+  "updated_at": "2026-12-23T17:31:32+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -221,10 +221,13 @@
       "label": "AI가전 모음전",
       "category": "appliance",
       "event_id": 2803,
-      "status": "available",
+      "status": "used",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #7 · 12/25 14:30 QA 배정"
+      "note": "R06 A안 #7 · 12/25 14:30 QA 배정",
+      "used_at": "2026-12-23T17:31:32+09:00",
+      "used_in": "2026-12-23-1730",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSNEKBliqu"
     },
     {
       "code": "jHFaRLebts",
