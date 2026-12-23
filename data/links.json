@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-23T21:01:45+09:00",
+  "updated_at": "2026-12-24T08:33:00+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -202,10 +202,13 @@
       "label": "프리미엄 키즈 선물하기",
       "category": "kids",
       "event_id": 2215,
-      "status": "available",
+      "status": "used",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #12 · 12/24 08:30 QA 배정"
+      "note": "R06 A안 #12 · 12/24 08:30 QA 배정",
+      "used_at": "2026-12-24T08:33:00+09:00",
+      "used_in": "2026-12-24-0830",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhT0MTvAGcZ"
     },
     {
       "code": "jHE57c8bW8",
