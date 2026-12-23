@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-23T17:31:32+09:00",
+  "updated_at": "2026-12-23T19:01:34+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -61,10 +61,13 @@
       "label": "로켓설치 가구/리빙 특가 상품 (상시)",
       "category": "home",
       "event_id": 2276,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "needs_landing_check": false,
-      "note": "R02 기획전 미사용 (상시, 신규) · 12/24 16:00 QA 배정. R06 A안 #9 jHFaRLebts와 동일 기획전(택1)"
+      "note": "R02 기획전 미사용 (상시, 신규) · 12/24 16:00 QA 배정. R06 A안 #9 jHFaRLebts와 동일 기획전(택1)",
+      "used_at": "2026-12-23T19:01:34+09:00",
+      "used_in": "2026-12-23-1900",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSXXXhlgfs"
     },
     {
       "code": "jHEXeKwlVI",

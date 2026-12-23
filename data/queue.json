@@ -199,8 +199,26 @@
       "link_codes": [
         "jEBnutRsNU"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179",
+      "published_at": "2026-12-23T10:01:21Z",
+      "published_at_kst": "2026-12-23T19:01:21+09:00",
+      "post_id": "18347412715279969",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhSXXXhlgfs",
+      "text_chars": 127,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "로켓설치 가구/리빙 특가 상품 (상시) 👇 https://link.coupang.com/a/jGPgeexlWS",
+      "link_codes_used": [
+        "jGPgeexlWS"
+      ],
+      "link_replacements": [
+        {
+          "dropped": "jEBnutRsNU",
+          "with": "jGPgeexlWS"
+        }
+      ],
+      "reply_post_id": "17974054437195095",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhSXYgslltM"
     },
     {
       "id": "2026-12-23-2100",

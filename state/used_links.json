@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-23T17:31:32+09:00",
+  "updated_at": "2026-12-23T19:01:34+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -294,6 +294,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhSNFXLlv6k",
       "queue_id": "2026-12-23-1730",
       "title": "2026-12-23 17:30 · 새해 노트북, 학생 vs 직장인",
+      "source": "publish_samal.py"
+    },
+    "jGPgeexlWS": {
+      "url": "https://link.coupang.com/a/jGPgeexlWS",
+      "label": "로켓설치 가구/리빙 특가 상품 (상시)",
+      "used_at": "2026-12-23T19:01:34+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSXXXhlgfs",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhSXYgslltM",
+      "queue_id": "2026-12-23-1900",
+      "title": "2026-12-23 19:00 · 이브 전날 밤 10분 세팅",
       "source": "publish_samal.py"
     }
   }
