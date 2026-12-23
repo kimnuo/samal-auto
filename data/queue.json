@@ -62,8 +62,20 @@
       "link_codes": [
         "jEBkAjEBno"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797863748.117179",
+      "published_at": "2026-12-23T04:01:28Z",
+      "published_at_kst": "2026-12-23T13:01:28+09:00",
+      "post_id": "18061711931583989",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhRuLoPFTFD",
+      "text_chars": 152,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "프리미엄 연말파티 (~12/30) 👇 https://link.coupang.com/a/jEBkAjEBno",
+      "link_codes_used": [
+        "jEBkAjEBno"
+      ],
+      "reply_post_id": "18112916939206134",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhRuMrkFXAQ"
     },
     {
       "id": "2026-12-23-1430",

@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-23T11:31:29+09:00",
+  "updated_at": "2026-12-23T13:01:38+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -244,6 +244,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhRj4jbkaA4",
       "queue_id": "2026-12-23-1130",
       "title": "2026-12-23 11:30 · 로봇청소기 vs 무선청소기",
+      "source": "publish_samal.py"
+    },
+    "jEBkAjEBno": {
+      "url": "https://link.coupang.com/a/jEBkAjEBno",
+      "label": "프리미엄 연말파티 (로켓프레시, ~12/30)",
+      "used_at": "2026-12-23T13:01:38+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhRuLoPFTFD",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhRuMrkFXAQ",
+      "queue_id": "2026-12-23-1300",
+      "title": "2026-12-23 13:00 · 이브 홈파티 D-1 장보기 리스트",
       "source": "publish_samal.py"
     }
   }

@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-23T11:31:29+09:00",
+  "updated_at": "2026-12-23T13:01:38+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -8,10 +8,13 @@
       "label": "프리미엄 연말파티 (로켓프레시, ~12/30)",
       "category": "food",
       "event_id": null,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "needs_landing_check": false,
-      "note": "`#리서치-아이템` R02 기획전 20건 미사용 · 랜딩 정상 확인(12/21). 12/23 13:00 대기열 원고에 지정됨"
+      "note": "`#리서치-아이템` R02 기획전 20건 미사용 · 랜딩 정상 확인(12/21). 12/23 13:00 대기열 원고에 지정됨",
+      "used_at": "2026-12-23T13:01:38+09:00",
+      "used_in": "2026-12-23-1300",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhRuLoPFTFD"
     },
     {
       "code": "jEBv033cyW",
