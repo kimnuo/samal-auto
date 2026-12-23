@@ -259,9 +259,13 @@
       "text": "이 글은 쿠팡 파트너스 활동으로 수수료를 받을 수 있습니다.\n\n오늘은 크리스마스 이브예요 🎄\n선물을 아직 못 샀다면 오늘 체크할 것 3가지\n① 받는 날짜: 상세페이지의 '도착 예정일'부터 보기\n② 직접 주기 어렵다면 모바일 상품권도 방법\n③ 늦어지면 카드에 \"곧 도착해요\" 한 줄 쓰기\n#크리스마스이브 #크리스마스선물",
       "comment": "아직 선물 못 산 분 손 🙋",
       "link_codes": [],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907192.237819",
-      "note": "본문 마지막 줄 삭제: \"선물 마켓 기획전은 오늘까지예요.\" · QA 링크 교체표: 링크 없음"
+      "note": "본문 마지막 줄 삭제: \"선물 마켓 기획전은 오늘까지예요.\" · QA 링크 교체표: 링크 없음",
+      "published_at": "2026-12-23T22:03:00+00:00",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhTp-78ki8M",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhTqCA4ktwP",
+      "published_via": "browser_fallback"
     },
     {
       "id": "2026-12-24-0830",
