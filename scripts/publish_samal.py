@@ -56,6 +56,7 @@ KST = dt.timezone(dt.timedelta(hours=9))
 SLOT_TOLERANCE = dt.timedelta(minutes=15)   # 크론이 몇 분 먼저 떠도 이 슬롯으로 인정
 MAX_LAG = dt.timedelta(hours=4)             # 슬롯 시각을 4시간 넘긴 원고는 expired 처리
 QUEUE_LOW_WATER = 5                         # 미발행 원고 / 미사용 링크 경고 기준
+RECYCLE_COOLDOWN = dt.timedelta(days=3)     # 이전 상시/미만료 링크 재활용 최소 간격
 
 
 class ValidationError(RuntimeError):
@@ -185,29 +186,118 @@ def split_segments(comment: str) -> list[str]:
     return parts
 
 
-def choose_replacement(item: dict, links: list[dict], used_codes: set[str], exclude: set[str]) -> dict | None:
-    cands = [
-        (i, l) for i, l in enumerate(links)
-        if l.get("status") == "available" and l.get("code") and l["code"] not in used_codes and l["code"] not in exclude
-    ]
-    if not cands:
+def _is_qa_skip(l: dict) -> bool:
+    return bool(l.get("qa_skip")) or ("QA: 쓰지 않음" in (l.get("note") or ""))
+
+
+def _is_expired(l: dict, now: dt.datetime) -> bool:
+    exp = (l.get("expires_at") or "").strip()
+    if not exp:
+        return False
+    try:
+        exp_date = dt.date.fromisoformat(exp[:10])
+    except ValueError:
+        return False
+    return now.astimezone(KST).date() > exp_date
+
+
+def _last_used_dt(l: dict, used: dict) -> dt.datetime | None:
+    code = l.get("code")
+    ts = (used.get(code) or {}).get("used_at") or l.get("used_at")
+    if not ts:
         return None
+    try:
+        t = dt.datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=KST)
+        return t.astimezone(dt.timezone.utc)
+    except ValueError:
+        return None
+
+
+def _can_recycle(l: dict, used: dict, now: dt.datetime) -> bool:
+    if _is_qa_skip(l) or _is_expired(l, now):
+        return False
+    if l.get("recyclable") is False:
+        return False
+    last_dt = _last_used_dt(l, used)
+    if last_dt is None:
+        return True
+    return (now - last_dt) >= RECYCLE_COOLDOWN
+
+
+def choose_replacement(
+    item: dict,
+    links: list[dict],
+    used_codes: set[str],
+    exclude: set[str],
+    *,
+    used: dict | None = None,
+    now: dt.datetime | None = None,
+) -> dict | None:
+    now = now or now_utc()
+    used = used or {}
     topic = (item.get("topic") or "").strip()
 
-    def sort_key(pair):
+    # 1순위: 미사용 available 링크 (qa_skip·만료 제외)
+    fresh = [
+        (i, l) for i, l in enumerate(links)
+        if l.get("status") == "available"
+        and l.get("code")
+        and l["code"] not in used_codes
+        and l["code"] not in exclude
+        and not _is_qa_skip(l)
+        and not _is_expired(l, now)
+    ]
+    if fresh:
+        def fresh_key(pair):
+            idx, l = pair
+            return (
+                0 if (topic and (l.get("category") or "") == topic) else 1,
+                0 if l.get("verified_mlp") else 1,
+                0 if not l.get("needs_landing_check") else 1,
+                idx,
+            )
+        return sorted(fresh, key=fresh_key)[0][1]
+
+    # 2순위: 3일+ 쿨다운이 지난 미만료/상시 링크 재활용
+    recyclable = [
+        (i, l) for i, l in enumerate(links)
+        if l.get("code")
+        and l["code"] in used_codes
+        and l["code"] not in exclude
+        and _can_recycle(l, used, now)
+    ]
+    if not recyclable:
+        return None
+
+    def rec_key(pair):
         idx, l = pair
+        last_dt = _last_used_dt(l, used)
+        ts_val = last_dt.timestamp() if last_dt else 0.0
         return (
-            0 if (topic and (l.get("category") or "") == topic) else 1,   # 주제 카테고리 일치 우선
-            0 if l.get("verified_mlp") else 1,                             # verified_mlp 우선
-            0 if not l.get("needs_landing_check") else 1,                  # 랜딩 확인 필요 없는 것 우선
-            idx,                                                           # links.json 순서
+            0 if (topic and (l.get("category") or "") == topic) else 1,
+            0 if l.get("verified_mlp") else 1,
+            0 if not l.get("needs_landing_check") else 1,
+            ts_val,  # 가장 오래 전에 쓴 링크 우선
+            idx,
         )
 
-    return sorted(cands, key=sort_key)[0][1]
+    return sorted(recyclable, key=rec_key)[0][1]
 
 
-def plan_comment(item: dict, links: list[dict], used_codes: set[str]) -> dict:
-    """원고의 첫 댓글에서 사용(중복) 링크를 걸러내고, 있으면 미사용 링크로 자동 교체한다."""
+def plan_comment(
+    item: dict,
+    links: list[dict],
+    used_codes: set[str],
+    *,
+    used: dict | None = None,
+    now: dt.datetime | None = None,
+) -> dict:
+    """원고의 첫 댓글에서 사용(중복) 링크를 걸러내고, 미사용 링크(없으면 3일+ 경과 미만료 링크)로 자동 교체한다."""
+    now = now or now_utc()
+    used = used or {}
+    links_by_code = {l.get("code"): l for l in links if l.get("code")}
     comment = (item.get("comment") or "").strip()
     codes = extract_codes(comment)
     plan = {
@@ -215,6 +305,7 @@ def plan_comment(item: dict, links: list[dict], used_codes: set[str]) -> dict:
         "codes": codes,
         "kept_codes": list(codes),
         "used_codes_found": [],
+        "recycled": [],
         "replaced": [],      # [{"dropped": code, "with": code}]
         "dropped": [],       # 링크 대체 없이 뺀 코드
         "warnings": [],
@@ -225,7 +316,17 @@ def plan_comment(item: dict, links: list[dict], used_codes: set[str]) -> dict:
     def needs_check(code: str) -> bool:
         return any(l.get("code") == code and l.get("needs_landing_check") for l in links)
 
-    used_conflict = [c for c in codes if c in used_codes]
+    def blocked_used(code: str) -> bool:
+        if code not in used_codes:
+            return False
+        l = links_by_code.get(code)
+        if l is not None and _can_recycle(l, used, now):
+            plan["recycled"].append(code)
+            plan["warnings"].append(f"재활용 링크 사용(3일+ 경과·미만료): {code}")
+            return False
+        return True
+
+    used_conflict = [c for c in codes if blocked_used(c)]
     if not used_conflict:
         risky = [c for c in codes if needs_check(c)]
         if risky:
@@ -238,7 +339,7 @@ def plan_comment(item: dict, links: list[dict], used_codes: set[str]) -> dict:
     kept_codes: list[str] = []
     for seg in segments:
         seg_codes = extract_codes(seg)
-        if any(c in used_codes for c in seg_codes):
+        if any(c in used_conflict for c in seg_codes):
             continue
         kept_segments.append(seg)
         for c in seg_codes:
@@ -248,13 +349,23 @@ def plan_comment(item: dict, links: list[dict], used_codes: set[str]) -> dict:
     if risky_kept:
         plan["warnings"].append("needs_landing_check: " + ", ".join(risky_kept))
 
-    # 대체 링크 1개 선택 (이미 댓글에 남아 있는 코드는 제외)
-    repl = choose_replacement(item, links, used_codes, exclude=set(kept_codes) | set(used_conflict))
+    # 대체 링크 1개 선택 (미사용 우선, 없으면 3일+ 쿨다운 재활용)
+    repl = choose_replacement(
+        item,
+        links,
+        used_codes,
+        exclude=set(kept_codes) | set(used_conflict),
+        used=used,
+        now=now,
+    )
     if repl is not None:
         new_seg = f"{repl.get('label') or repl['code']} 👇 {repl.get('url') or 'https://link.coupang.com/a/' + repl['code']}"
         kept_segments.append(new_seg)
         kept_codes.append(repl["code"])
         plan["replaced"] = [{"dropped": c, "with": repl["code"]} for c in used_conflict]
+        if repl["code"] in used_codes:
+            plan["recycled"].append(repl["code"])
+            plan["warnings"].append(f"재활용 대체 링크 {repl['code']} 사용(3일+ 경과·미만료)")
         if repl.get("needs_landing_check"):
             plan["warnings"].append(f"교체 링크 {repl['code']} 는 랜딩 확인이 필요한 미검증 링크(pages.coupang.com)입니다")
         else:
@@ -448,7 +559,7 @@ def main() -> int:
             try:
                 body, inserted = validate_body(it.get("text", ""), it.get("id", "?"))
                 validate_comment(it.get("comment"), it.get("id", "?"))
-                plan = plan_comment(it, links, used_codes)
+                plan = plan_comment(it, links, used_codes, used=used, now=now)
                 flag = " (대가성 문구 자동 삽입 필요)" if inserted else ""
                 if plan["used_codes_found"]:
                     flag += f" · 사용 링크 {plan['used_codes_found']} → 교체 {plan['replaced'] or plan['dropped']}"
@@ -497,7 +608,7 @@ def main() -> int:
     body, disclaimer_inserted = validate_body(item.get("text", ""), item_id)
     if disclaimer_inserted:
         log(f"대가성 문구가 본문 첫 줄에 없어 자동 삽입했습니다: {item_id}")
-    plan = plan_comment(item, links, used_codes)
+    plan = plan_comment(item, links, used_codes, used=used, now=now)
     comment = validate_comment(plan["comment"], item_id)
     if plan["used_codes_found"]:
         log(f"원고 지정 링크가 이미 사용됨: {plan['used_codes_found']} → "
