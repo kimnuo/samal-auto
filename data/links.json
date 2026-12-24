@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-24T08:33:00+09:00",
+  "updated_at": "2026-12-24T18:31:00+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -14,7 +14,9 @@
       "note": "`#리서치-아이템` R02 기획전 20건 미사용 · 랜딩 정상 확인(12/21). 12/23 13:00 대기열 원고에 지정됨",
       "used_at": "2026-12-23T13:01:38+09:00",
       "used_in": "2026-12-23-1300",
-      "post_url": "https://www.threads.com/@samal_lab/post/DhRuLoPFTFD"
+      "post_url": "https://www.threads.com/@samal_lab/post/DhRuLoPFTFD",
+      "expires_at": "2026-12-30",
+      "recyclable": true
     },
     {
       "code": "jEBv033cyW",
@@ -28,7 +30,9 @@
       "note": "R02 기획전 미사용 · 12/23 14:30·12/24 14:30 원고 지정. 기획전 종료 12/24",
       "used_at": "2026-12-23T14:30:57+09:00",
       "used_in": "2026-12-23-1430",
-      "post_url": "https://www.threads.com/@samal_lab/post/DhR4ZmHlpRM"
+      "post_url": "https://www.threads.com/@samal_lab/post/DhR4ZmHlpRM",
+      "expires_at": "2026-12-24",
+      "recyclable": false
     },
     {
       "code": "jEBxE1JGpM",
@@ -42,7 +46,9 @@
       "note": "R02 기획전 미사용. 카테고리 표기가 '가전디지털'이라 랜딩 상품이 욕실용품인지 확인 필요(notes.md [가정])",
       "used_at": "2026-12-23T21:01:45+09:00",
       "used_in": "2026-12-23-2100",
-      "post_url": "https://www.threads.com/@samal_lab/post/DhSlH5ukTud"
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSlH5ukTud",
+      "expires_at": "2026-12-30",
+      "recyclable": true
     },
     {
       "code": "jGGKBLjFOS",
@@ -56,7 +62,8 @@
       "note": "R02 기획전 미사용 (상시, 신규) · 12/24 17:30 QA 배정",
       "used_at": "2026-12-23T16:01:33+09:00",
       "used_in": "2026-12-23-1600",
-      "post_url": "https://www.threads.com/@samal_lab/post/DhSCxF7G9An"
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSCxF7G9An",
+      "recyclable": true
     },
     {
       "code": "jGPgeexlWS",
@@ -70,7 +77,8 @@
       "note": "R02 기획전 미사용 (상시, 신규) · 12/24 16:00 QA 배정. R06 A안 #9 jHFaRLebts와 동일 기획전(택1)",
       "used_at": "2026-12-23T19:01:34+09:00",
       "used_in": "2026-12-23-1900",
-      "post_url": "https://www.threads.com/@samal_lab/post/DhSXXXhlgfs"
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSXXXhlgfs",
+      "recyclable": true
     },
     {
       "code": "jHEXeKwlVI",
@@ -83,7 +91,8 @@
       "needs_landing_check": true,
       "note": "R06 A안 #1 · 12/24 13:00 QA 배정",
       "used_at": "2026-12-24T13:03:00+09:00",
-      "used_in": "2026-12-24-1300"
+      "used_in": "2026-12-24-1300",
+      "recyclable": true
     },
     {
       "code": "jHE9QlMEiy",
@@ -97,7 +106,8 @@
       "note": "R06 A안 #2 · 12/26 07:00 QA 배정",
       "used_at": "2026-12-23T14:30:57+09:00",
       "used_in": "2026-12-23-1430",
-      "post_url": "https://www.threads.com/@samal_lab/post/DhR4ZmHlpRM"
+      "post_url": "https://www.threads.com/@samal_lab/post/DhR4ZmHlpRM",
+      "recyclable": true
     },
     {
       "code": "jHFfxAfbBA",
@@ -108,7 +118,8 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #13 · 12/28 이후로 남김 (1월 새해 다짐 글 예정)"
+      "note": "R06 A안 #13 · 12/28 이후로 남김 (1월 새해 다짐 글 예정)",
+      "recyclable": true
     },
     {
       "code": "jHFgoilBi8",
@@ -119,7 +130,8 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #14 · 12/26 17:30 QA 배정"
+      "note": "R06 A안 #14 · 12/26 17:30 QA 배정",
+      "recyclable": true
     },
     {
       "code": "jHFhWDuIeq",
@@ -130,7 +142,8 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #16 · 12/26 10:00 QA 배정"
+      "note": "R06 A안 #16 · 12/26 10:00 QA 배정",
+      "recyclable": true
     },
     {
       "code": "jHE2FGcKyq",
@@ -141,7 +154,8 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #3 · 12/28 11:30 대기열 배정"
+      "note": "R06 A안 #3 · 12/28 11:30 대기열 배정",
+      "recyclable": true
     },
     {
       "code": "jHE3DqE1XE",
@@ -152,7 +166,8 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #4 · 12/29~30 사용 예정"
+      "note": "R06 A안 #4 · 12/29~30 사용 예정",
+      "recyclable": true
     },
     {
       "code": "jHE4XJXZSe",
@@ -163,7 +178,8 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #5 · 12/29~30 사용 예정"
+      "note": "R06 A안 #5 · 12/29~30 사용 예정",
+      "recyclable": true
     },
     {
       "code": "jHFccmMDnw",
@@ -174,7 +190,8 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #10 · 12/29~30 사용 예정"
+      "note": "R06 A안 #10 · 12/29~30 사용 예정",
+      "recyclable": true
     },
     {
       "code": "jHFg2C5Ffw",
@@ -185,7 +202,8 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #15 · 12/28 08:30 대기열 배정"
+      "note": "R06 A안 #15 · 12/28 08:30 대기열 배정",
+      "recyclable": true
     },
     {
       "code": "jHFdxyXk3U",
@@ -196,7 +214,8 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #11 · 12/28 14:30 대기열 배정"
+      "note": "R06 A안 #11 · 12/28 14:30 대기열 배정",
+      "recyclable": true
     },
     {
       "code": "jHFevgoDdc",
@@ -210,7 +229,8 @@
       "note": "R06 A안 #12 · 12/24 08:30 QA 배정",
       "used_at": "2026-12-24T08:33:00+09:00",
       "used_in": "2026-12-24-0830",
-      "post_url": "https://www.threads.com/@samal_lab/post/DhT0MTvAGcZ"
+      "post_url": "https://www.threads.com/@samal_lab/post/DhT0MTvAGcZ",
+      "recyclable": true
     },
     {
       "code": "jHE57c8bW8",
@@ -224,7 +244,8 @@
       "note": "R06 A안 #6 · 12/25 17:30 QA 배정",
       "used_at": "2026-12-23T11:31:29+09:00",
       "used_in": "2026-12-23-1130",
-      "post_url": "https://www.threads.com/@samal_lab/post/DhRj16Akd28"
+      "post_url": "https://www.threads.com/@samal_lab/post/DhRj16Akd28",
+      "recyclable": true
     },
     {
       "code": "jHE64Oigrl",
@@ -238,7 +259,8 @@
       "note": "R06 A안 #7 · 12/25 14:30 QA 배정",
       "used_at": "2026-12-23T17:31:32+09:00",
       "used_in": "2026-12-23-1730",
-      "post_url": "https://www.threads.com/@samal_lab/post/DhSNEKBliqu"
+      "post_url": "https://www.threads.com/@samal_lab/post/DhSNEKBliqu",
+      "recyclable": true
     },
     {
       "code": "jHFaRLebts",
@@ -249,7 +271,9 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #9 · jGPgeexlWS와 동일 기획전(이벤트 2276)이라 택1 — QA: 쓰지 않음"
+      "note": "R06 A안 #9 · jGPgeexlWS와 동일 기획전(이벤트 2276)이라 택1 — QA: 쓰지 않음",
+      "qa_skip": true,
+      "recyclable": false
     },
     {
       "code": "jHE8n7NPFc",
@@ -260,7 +284,194 @@
       "status": "available",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #8 · 12/28 17:30 대기열 배정"
+      "note": "R06 A안 #8 · 12/28 17:30 대기열 배정",
+      "recyclable": true
+    },
+    {
+      "code": "jJXTLcwaVo",
+      "url": "https://link.coupang.com/a/jJXTLcwaVo",
+      "label": "생활용품, 로켓으로 만나요",
+      "category": "home",
+      "event_id": 4804,
+      "expires_at": "2026-12-27",
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": true,
+      "needs_landing_check": false,
+      "note": "12/24 신규 발급 · 브라우저 랜딩 정상 확인(상품 목록 표시)"
+    },
+    {
+      "code": "jJXUK4xnwW",
+      "url": "https://link.coupang.com/a/jJXUK4xnwW",
+      "label": "생활용품, 기프트샵",
+      "category": "home",
+      "event_id": 4803,
+      "expires_at": "2026-12-27",
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · mlp 경로(landingId 6322), gift 겸용"
+    },
+    {
+      "code": "jJXVnR3aVg",
+      "url": "https://link.coupang.com/a/jJXVnR3aVg",
+      "label": "로켓뷰티, 뷰티 로드샵",
+      "category": "beauty",
+      "event_id": 4802,
+      "expires_at": "2026-12-27",
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · mlp 경로(landingId 6281)"
+    },
+    {
+      "code": "jJXVUqJckK",
+      "url": "https://link.coupang.com/a/jJXVUqJckK",
+      "label": "로켓뷰티, Hello Beauty",
+      "category": "beauty",
+      "event_id": 4800,
+      "expires_at": "2026-12-27",
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · mlp 경로(landingId 6280)"
+    },
+    {
+      "code": "jJXWspcqBw",
+      "url": "https://link.coupang.com/a/jJXWspcqBw",
+      "label": "자동차용품, 윈터 타이어",
+      "category": "auto",
+      "event_id": 4798,
+      "expires_at": "2026-12-27",
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · pages 경로"
+    },
+    {
+      "code": "jJXW1j81FA",
+      "url": "https://link.coupang.com/a/jJXW1j81FA",
+      "label": "반려동물용품, 펫 푸드 세일위크",
+      "category": "pets",
+      "event_id": 4786,
+      "expires_at": "2026-12-27",
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · mlp 경로(landingId 6318)"
+    },
+    {
+      "code": "jJXXupoRxc",
+      "url": "https://link.coupang.com/a/jJXXupoRxc",
+      "label": "로켓프레시, 1초 만에 한상차림",
+      "category": "food",
+      "event_id": 4305,
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · 상시"
+    },
+    {
+      "code": "jJXXYJj9cO",
+      "url": "https://link.coupang.com/a/jJXXYJj9cO",
+      "label": "로켓프레시, 치즈, 취향을 만나다",
+      "category": "food",
+      "event_id": 4253,
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · 상시"
+    },
+    {
+      "code": "jJXYtG1jS8",
+      "url": "https://link.coupang.com/a/jJXYtG1jS8",
+      "label": "가전디지털, iPhone 18 PRO",
+      "category": "appliance",
+      "event_id": 4490,
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · 상시"
+    },
+    {
+      "code": "jJXY1W7I1A",
+      "url": "https://link.coupang.com/a/jJXY1W7I1A",
+      "label": "로켓프레시, 내 손 안에 홈 카페",
+      "category": "food",
+      "event_id": 3773,
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · 상시"
+    },
+    {
+      "code": "jJXZzXVxO8",
+      "url": "https://link.coupang.com/a/jJXZzXVxO8",
+      "label": "로켓프레시, 제철식탁",
+      "category": "food",
+      "event_id": 3738,
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · 상시"
+    },
+    {
+      "code": "jJX0idgNGK",
+      "url": "https://link.coupang.com/a/jJX0idgNGK",
+      "label": "이달의 신상",
+      "category": "general",
+      "event_id": 3732,
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · 상시"
+    },
+    {
+      "code": "jJX0Uyxl24",
+      "url": "https://link.coupang.com/a/jJX0Uyxl24",
+      "label": "로켓프레시, 고기역전",
+      "category": "food",
+      "event_id": 2872,
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · 상시"
+    },
+    {
+      "code": "jJX1wRCXEO",
+      "url": "https://link.coupang.com/a/jJX1wRCXEO",
+      "label": "가전디지털, POWERBEATS FIT 출시",
+      "category": "appliance",
+      "event_id": 3488,
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · 상시"
+    },
+    {
+      "code": "jJX1Y3uYma",
+      "url": "https://link.coupang.com/a/jJX1Y3uYma",
+      "label": "가전디지털, 갤럭시 버즈",
+      "category": "appliance",
+      "event_id": 2143,
+      "status": "available",
+      "recyclable": true,
+      "verified_mlp": false,
+      "needs_landing_check": true,
+      "note": "12/24 신규 발급 · 상시"
     }
   ]
 }
