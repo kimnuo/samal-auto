@@ -339,9 +339,13 @@
       "link_codes": [
         "jHEXeKwlVI"
       ],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907192.237819",
-      "note": "QA 링크 교체표: jHEXeKwlVI 배정"
+      "note": "QA 링크 교체표: jHEXeKwlVI 배정",
+      "published_via": "browser_fallback",
+      "published_at": "2026-12-24T13:03:00+09:00",
+      "post_permalink": "https://www.threads.com/@samal_lab/post/DhUTHjjktdF",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhUTLpwEnOd"
     },
     {
       "id": "2026-12-24-1430",
