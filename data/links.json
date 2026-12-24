@@ -78,10 +78,12 @@
       "label": "문구/오피스, 집순이의 취미생활",
       "category": "stationery",
       "event_id": 2821,
-      "status": "available",
+      "status": "used",
       "verified_mlp": false,
       "needs_landing_check": true,
-      "note": "R06 A안 #1 · 12/24 13:00 QA 배정"
+      "note": "R06 A안 #1 · 12/24 13:00 QA 배정",
+      "used_at": "2026-12-24T13:03:00+09:00",
+      "used_in": "2026-12-24-1300"
     },
     {
       "code": "jHE9QlMEiy",
