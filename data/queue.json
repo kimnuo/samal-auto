@@ -462,8 +462,16 @@
       "link_codes": [
         "jEBkAjEBno"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907234.994759"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907234.994759",
+      "published_via": "browser_fallback",
+      "published_at": "2026-12-25T07:03:00+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhWOysIEpkr",
+      "comment_url": "https://www.threads.com/@samal_lab/post/DhWO3QlEp82",
+      "used_link_codes": [
+        "jJXY1W7I1A"
+      ],
+      "note": "Threads API 200/5258005 차단으로 브라우저 대체 발행; 지정 jEBkAjEBno(12/23 사용) 대신 신규 상시 jJXY1W7I1A 사용"
     },
     {
       "id": "2026-12-25-0830",
