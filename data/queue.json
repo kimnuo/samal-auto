@@ -402,9 +402,14 @@
       "link_codes": [
         "jGGKBLjFOS"
       ],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907192.237819",
-      "note": "본문 마지막 줄 삭제: \"유아동 X-MAS 특가는 내일까지예요.\" · QA 링크 교체표: jGGKBLjFOS 배정"
+      "note": "본문 마지막 줄 삭제: \"유아동 X-MAS 특가는 내일까지예요.\" · QA 링크 교체표: jGGKBLjFOS 배정",
+      "published_at": "2026-12-24T17:32:00+09:00",
+      "published_via": "browser_fallback",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhUyDYaknhE",
+      "comment_url": "https://www.threads.com/@samal_lab/post/DhUyHYHErgZ",
+      "publish_note": "samal-auto Run #51546084123 Threads API 200/5258005 차단으로 브라우저 대체 발행. 지정 링크 jGGKBLjFOS는 12/23 기사용, jHFdxyXk3U는 12/28 14:30 배정 유지 위해 쿠팡 링크 미삽입·소통 댓글로 대체."
     },
     {
       "id": "2026-12-24-1900",
