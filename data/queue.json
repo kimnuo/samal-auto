@@ -360,8 +360,13 @@
       "link_codes": [
         "jEBv033cyW"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907192.237819"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907192.237819",
+      "published_via": "browser_fallback",
+      "published_at": "2026-12-24T14:32:00+09:00",
+      "post_permalink": "https://www.threads.com/@samal_lab/post/DhUdbe5ErdW",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhUdeW7knNO",
+      "note": "jEBv033cyW 기사용(12/23-1430) 및 남은 11개 타 카테고리 배정으로 링크 미삽입 소통 댓글 대체"
     },
     {
       "id": "2026-12-24-1600",
