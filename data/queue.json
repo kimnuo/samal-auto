@@ -8,7 +8,7 @@
     "2026-12-24~12/27: [R06 · 그로스] 12/24·12/25·12/26·12/27 대기열 최종본 (ts 1797907192.237819 / 1797907234.994759 / 1797907455.894529 / 1797910027.124659) + [R06 · QA] 12/24~27 링크 교체표 (ts 1797990082.562069) 반영",
     "2026-12-28: [R06 · 그로스] 12/28(월) 대기열 최종본 (ts 1797990304.924029)"
   ],
-  "updated_at": "2026-12-24T10:05:00+09:00",
+  "updated_at": "2026-12-24T16:05:00+09:00",
   "items": [
     {
       "id": "2026-12-23-1130",
@@ -381,9 +381,13 @@
       "link_codes": [
         "jGPgeexlWS"
       ],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907192.237819",
-      "note": "QA 링크 교체표: jGPgeexlWS 배정"
+      "note": "jGPgeexlWS 기사용(12/23-1900), jHFaRLebts 동일 이벤트(2276) 미사용 표시 및 다른 home 링크 없음으로 링크 미삽입 소통 댓글 대체",
+      "published_via": "browser_fallback",
+      "published_at": "2026-12-24T16:03:00+09:00",
+      "post_permalink": "https://www.threads.com/@samal_lab/post/DhUnz5XkvXk",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhUn3EckjrR"
     },
     {
       "id": "2026-12-24-1730",
