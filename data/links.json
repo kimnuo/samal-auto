@@ -407,11 +407,14 @@
       "label": "로켓프레시, 내 손 안에 홈 카페",
       "category": "food",
       "event_id": 3773,
-      "status": "available",
+      "status": "used",
       "recyclable": true,
-      "verified_mlp": false,
-      "needs_landing_check": true,
-      "note": "12/24 신규 발급 · 상시"
+      "verified_mlp": true,
+      "needs_landing_check": false,
+      "note": "12/24 신규 발급 · 상시",
+      "used_at": "2026-12-25T07:04:00+09:00",
+      "used_in": "2026-12-25-0700",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhWOysIEpkr"
     },
     {
       "code": "jJXZzXVxO8",
