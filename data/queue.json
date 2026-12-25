@@ -8,7 +8,7 @@
     "2026-12-24~12/27: [R06 · 그로스] 12/24·12/25·12/26·12/27 대기열 최종본 (ts 1797907192.237819 / 1797907234.994759 / 1797907455.894529 / 1797910027.124659) + [R06 · QA] 12/24~27 링크 교체표 (ts 1797990082.562069) 반영",
     "2026-12-28: [R06 · 그로스] 12/28(월) 대기열 최종본 (ts 1797990304.924029)"
   ],
-  "updated_at": "2026-12-25T13:04:56+09:00",
+  "updated_at": "2026-12-25T14:34:24+09:00",
   "items": [
     {
       "id": "2026-12-23-1130",
@@ -562,9 +562,16 @@
       "link_codes": [
         "jHE64Oigrl"
       ],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907234.994759",
-      "note": "QA 링크 교체표: jHE64Oigrl 배정"
+      "note": "API block (Run #51732315875, OAuthException 200/5258005) → 브라우저 대체 발행, jHE64Oigrl(쿨다운)→jJXVnR3aVg 교체",
+      "published_at": "2026-12-25T14:34:24+09:00",
+      "published_via": "browser_fallback",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhXCNdOALTS",
+      "comment_url": "https://www.threads.com/@samal_lab/post/DhXCRdHgMxn",
+      "used_link_codes": [
+        "jJXVnR3aVg"
+      ]
     },
     {
       "id": "2026-12-25-1600",
