@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-24T18:31:00+09:00",
+  "updated_at": "2026-12-25T14:34:24+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -320,11 +320,14 @@
       "category": "beauty",
       "event_id": 4802,
       "expires_at": "2026-12-27",
-      "status": "available",
+      "status": "used",
       "recyclable": true,
-      "verified_mlp": false,
+      "verified_mlp": true,
       "needs_landing_check": true,
-      "note": "12/24 신규 발급 · mlp 경로(landingId 6281)"
+      "note": "12/24 신규 발급 · mlp 경로(landingId 6281)",
+      "used_at": "2026-12-25T14:34:24+09:00",
+      "used_in": "2026-12-25-1430",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhXCNdOALTS"
     },
     {
       "code": "jJXVUqJckK",
