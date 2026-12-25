@@ -338,11 +338,14 @@
       "category": "beauty",
       "event_id": 4800,
       "expires_at": "2026-12-27",
-      "status": "available",
+      "status": "used",
       "recyclable": true,
-      "verified_mlp": false,
-      "needs_landing_check": true,
-      "note": "12/24 신규 발급 · mlp 경로(landingId 6280)"
+      "verified_mlp": true,
+      "needs_landing_check": false,
+      "note": "12/24 신규 발급 · mlp 경로(landingId 6280)",
+      "used_at": "2026-12-26T07:05:00+09:00",
+      "used_in": "2026-12-26-0700",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhYz2VTkq6b"
     },
     {
       "code": "jJXWspcqBw",
