@@ -294,11 +294,13 @@
       "category": "home",
       "event_id": 4804,
       "expires_at": "2026-12-27",
-      "status": "available",
+      "status": "used",
       "recyclable": true,
       "verified_mlp": true,
       "needs_landing_check": false,
-      "note": "12/24 신규 발급 · 브라우저 랜딩 정상 확인(상품 목록 표시)"
+      "note": "12/24 신규 발급 · 브라우저 랜딩 정상 확인(상품 목록 표시)",
+      "used_at": "2026-12-25T17:33:00+09:00",
+      "used_in": "2026-12-25-1730"
     },
     {
       "code": "jJXUK4xnwW",
