@@ -663,13 +663,21 @@
       "title": "새해 목표는 1개만",
       "topic": "books",
       "text": "이 글은 쿠팡 파트너스 활동으로 수수료를 받을 수 있습니다.\n\n1월 1일에 목표 다섯 개 적어놓고\n2월 되면 하나도 기억 안 나는 거, 다들 겪어봤지?\n\n올해는 딱 하나만 남기기로 함.\n숫자로 적고, 눈에 보이는 곳에 붙이고, 점검은 한 번만.\n\n뭘 어떻게 남겼길래 2월에도 살아남는지는 첫 댓글에 풀어둘게 ↓\n#새해목표 #새해준비",
-      "comment": "목표는 딱 하나만, '주 2회 30분 걷기'처럼 숫자로 적어서 눈에 보이는 곳에 붙여두면 됨. 점검은 1월 31일에 한 번만 하고. 새해 목표는 뭐로 정했어?\n목표 적을 노트나 책은 도서·문구 쪽에 있음 ↓ https://link.coupang.com/a/jHE9QlMEiy",
+      "comment": "목표는 딱 하나만, '주 2회 30분 걷기'처럼 숫자로 적어서 눈에 보이는 곳에 붙여두면 됨. 점검은 1월 31일에 한 번만 하고. 새해 목표는 뭐로 정했어?\n새해엔 피부 관리부터 챙기려는 쪽은 여기 ↓ https://link.coupang.com/a/jJXVUqJckK",
       "link_codes": [
         "jHE9QlMEiy"
       ],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907455.894529",
-      "note": "QA 링크 교체표: jHE9QlMEiy 배정"
+      "note": "QA 링크 교체표: jHE9QlMEiy 배정",
+      "published_via": "browser_fallback",
+      "published_at": "2026-12-26T07:05:00+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhYz2VTkq6b",
+      "comment_url": "https://www.threads.com/@samal_lab/post/DhYz53fkqoy",
+      "used_link_codes": [
+        "jJXVUqJckK"
+      ],
+      "publish_note": "API 5258005 지속(Run #51854329990)으로 브라우저 대체 발행. jHE9QlMEiy 쿨다운 + jHFfxAfbBA/jJX0idgNGK pages.coupang.com 랜딩 차단 → 정상 열리는 jJXVUqJckK(로켓뷰티, Hello Beauty)로 교체."
     },
     {
       "id": "2026-12-26-0830",
