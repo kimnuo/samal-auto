@@ -605,9 +605,16 @@
       "link_codes": [
         "jHE57c8bW8"
       ],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797907234.994759",
-      "note": "QA 링크 교체표: jHE57c8bW8 배정"
+      "note": "QA 링크 교체표: jHE57c8bW8 배정",
+      "published_at": "2026-12-25T17:33:00+09:00",
+      "published_via": "browser_fallback",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhXW1yskteP",
+      "comment_url": "https://www.threads.com/@samal_lab/post/DhXW5b-khRw",
+      "used_link_codes": [
+        "jJXTLcwaVo"
+      ]
     },
     {
       "id": "2026-12-25-1900",
