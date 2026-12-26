@@ -299,7 +299,7 @@
       "verified_mlp": true,
       "needs_landing_check": false,
       "note": "12/24 신규 발급 · 브라우저 랜딩 정상 확인(상품 목록 표시)",
-      "used_at": "2026-12-25T17:33:00+09:00",
+      "used_at": "2026-12-26T22:12:00+09:00",
       "used_in": "2026-12-25-1730"
     },
     {
@@ -309,11 +309,12 @@
       "category": "home",
       "event_id": 4803,
       "expires_at": "2026-12-27",
-      "status": "available",
+      "status": "used",
       "recyclable": true,
-      "verified_mlp": false,
+      "verified_mlp": true,
       "needs_landing_check": true,
-      "note": "12/24 신규 발급 · mlp 경로(landingId 6322), gift 겸용"
+      "note": "12/24 신규 발급 · mlp 경로(landingId 6322), gift 겸용",
+      "used_at": "2026-12-26T22:12:00+09:00"
     },
     {
       "code": "jJXVnR3aVg",
@@ -403,11 +404,12 @@
       "label": "가전디지털, iPhone 18 PRO",
       "category": "appliance",
       "event_id": 4490,
-      "status": "available",
+      "status": "used",
       "recyclable": true,
-      "verified_mlp": false,
+      "verified_mlp": true,
       "needs_landing_check": true,
-      "note": "12/24 신규 발급 · 상시"
+      "note": "12/24 신규 발급 · 상시",
+      "used_at": "2026-12-26T22:12:00+09:00"
     },
     {
       "code": "jJXY1W7I1A",
