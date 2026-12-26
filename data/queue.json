@@ -916,9 +916,16 @@
       "link_codes": [
         "jNyFWomPLM"
       ],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797910027.124659",
-      "note": "12/26 신규 발급·검증 완료 링크 배정"
+      "note": "12/26 신규 발급·검증 완료 링크 배정",
+      "published_at": "2026-12-27T07:06:00+09:00",
+      "published_via": "browser_fallback",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhbYnbdGbpl",
+      "comment_url": "https://www.threads.com/@samal_lab/post/DhbYqlGmWll",
+      "link_codes_used": [
+        "jNyFWomPLM"
+      ]
     },
     {
       "id": "2026-12-27-0830",
