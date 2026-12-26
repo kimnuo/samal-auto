@@ -505,14 +505,15 @@
       "url": "https://link.coupang.com/a/jNyFWomPLM",
       "category": "food",
       "label": "식품, 크리스마스 푸드 마켓",
-      "status": "available",
-      "used_at": null,
+      "status": "used",
+      "used_at": "2026-12-27T07:06:00+09:00",
       "verified_mlp": true,
       "landing_type": "mlp",
       "landing_id": 5919,
       "event_id": 4720,
       "expires_at": "2026-12-27",
-      "added_at": "2026-12-26T22:57:00+09:00"
+      "added_at": "2026-12-26T22:57:00+09:00",
+      "used_in": "2026-12-27-0700"
     },
     {
       "code": "jNyB1yTOnc",
