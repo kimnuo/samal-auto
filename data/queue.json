@@ -8,7 +8,7 @@
     "2026-12-24~12/27: [R06 · 그로스] 12/24·12/25·12/26·12/27 대기열 최종본 (ts 1797907192.237819 / 1797907234.994759 / 1797907455.894529 / 1797910027.124659) + [R06 · QA] 12/24~27 링크 교체표 (ts 1797990082.562069) 반영",
     "2026-12-28: [R06 · 그로스] 12/28(월) 대기열 최종본 (ts 1797990304.924029)"
   ],
-  "updated_at": "2026-12-27T11:34:00+09:00",
+  "updated_at": "2026-12-27T13:07:00+09:00",
   "items": [
     {
       "id": "2026-12-23-1130",
@@ -1012,9 +1012,16 @@
       "link_codes": [
         "jNyrypTLWe"
       ],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797910027.124659",
-      "note": "12/26 신규 발급·검증 완료 링크 배정"
+      "note": "Run #52053932899 API 5258005 -> browser_fallback, 링크 jNyrypTLWe(다이어리·캘린더 mlp 5795) 랜딩·카드 정상 노출",
+      "published_via": "browser_fallback",
+      "published_at": "2026-12-27T13:07:00+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhcBxcrAMOD",
+      "comment_url": "https://www.threads.com/@samal_lab/post/DhcB4EtAB1r",
+      "link_codes_used": [
+        "jNyrypTLWe"
+      ]
     },
     {
       "id": "2026-12-27-1430",
