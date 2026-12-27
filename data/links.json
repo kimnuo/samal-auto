@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-27T17:34:00+09:00",
+  "updated_at": "2026-12-27T19:03:00+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -677,14 +677,15 @@
       "url": "https://link.coupang.com/a/jNArK4gIsm",
       "category": "general",
       "label": "2026 크리스마스 선물마켓 (공지 230 · 간편 링크)",
-      "status": "available",
-      "used_at": null,
+      "status": "used",
+      "used_at": "2026-12-27T19:03:00+09:00",
       "verified_mlp": true,
       "landing_type": "mlp",
       "landing_id": 5808,
       "event_id": null,
       "expires_at": "",
-      "added_at": "2026-12-26T22:57:00+09:00"
+      "added_at": "2026-12-26T22:57:00+09:00",
+      "used_post_id": "2026-12-27-1900"
     }
   ]
 }
