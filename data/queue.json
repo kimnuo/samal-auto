@@ -1182,8 +1182,16 @@
       "link_codes": [
         "jHFg2C5Ffw"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029",
+      "publish_mode": "browser_fallback",
+      "published_at": "2026-12-28T08:34:00+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DheHiG7Ep5y",
+      "comment_url": "https://www.threads.com/@samal_lab/post/DheHkwlkg2p",
+      "link_codes_used": [
+        "jHFg2C5Ffw"
+      ],
+      "failed_api_run": "52188468668"
     },
     {
       "id": "2026-12-28-1000",
