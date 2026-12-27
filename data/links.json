@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-27T08:34:00+09:00",
+  "updated_at": "2026-12-27T10:03:00+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -491,14 +491,17 @@
       "url": "https://link.coupang.com/a/jNyyokCCkK",
       "category": "food",
       "label": "로켓프레시, 크리스마스 & 연말 홈파티",
-      "status": "available",
+      "status": "used",
       "used_at": null,
       "verified_mlp": true,
       "landing_type": "mlp",
       "landing_id": 6092,
       "event_id": 4781,
       "expires_at": "2026-12-31",
-      "added_at": "2026-12-26T22:57:00+09:00"
+      "added_at": "2026-12-26T22:57:00+09:00",
+      "last_used_at": "2026-12-27T10:03:00+09:00",
+      "last_used_post_id": "2026-12-27-1000",
+      "use_count": 1
     },
     {
       "code": "jNyFWomPLM",
