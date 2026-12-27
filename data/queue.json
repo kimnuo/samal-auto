@@ -8,7 +8,7 @@
     "2026-12-24~12/27: [R06 · 그로스] 12/24·12/25·12/26·12/27 대기열 최종본 (ts 1797907192.237819 / 1797907234.994759 / 1797907455.894529 / 1797910027.124659) + [R06 · QA] 12/24~27 링크 교체표 (ts 1797990082.562069) 반영",
     "2026-12-28: [R06 · 그로스] 12/28(월) 대기열 최종본 (ts 1797990304.924029)"
   ],
-  "updated_at": "2026-12-27T16:04:00+09:00",
+  "updated_at": "2026-12-27T17:34:00+09:00",
   "items": [
     {
       "id": "2026-12-23-1130",
@@ -1085,9 +1085,17 @@
       "link_codes": [
         "jNyESFBu8q"
       ],
-      "status": "pending",
+      "status": "published",
       "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797910027.124659",
-      "note": "12/26 신규 발급·검증 완료 링크 배정"
+      "note": "12/26 신규 발급·검증 완료 링크 배정",
+      "published_at": "2026-12-27T17:34:00+09:00",
+      "publish_mode": "browser_fallback",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhcgeYGErr_",
+      "comment_url": "https://www.threads.com/@samal_lab/post/Dhcghi2kvHM",
+      "link_codes_used": [
+        "jNyESFBu8q"
+      ],
+      "fallback_reason": "Threads API OAuthException 200 / error_subcode 5258005 (Run #52081745457, fbtrace_id: A-9vTzc1nLaPDzY9ZkYZlEm)"
     },
     {
       "id": "2026-12-27-1900",
