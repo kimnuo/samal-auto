@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-28T13:01:14+09:00",
+  "updated_at": "2026-12-28T14:31:34+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -344,6 +344,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhemIA8jdMi",
       "queue_id": "2026-12-28-1300",
       "title": "2026-12-28 13:00 · 점심시간 5분 스트레칭",
+      "source": "publish_samal.py"
+    },
+    "jHFdxyXk3U": {
+      "url": "https://link.coupang.com/a/jHFdxyXk3U",
+      "label": "로켓패션 키즈 셀렉트",
+      "used_at": "2026-12-28T14:31:34+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/Dhewcqflid-",
+      "reply_url": "https://www.threads.com/@samal_lab/post/Dhewdr3FlSg",
+      "queue_id": "2026-12-28-1430",
+      "title": "2026-12-28 14:30 · 겨울방학 아이 옷 정리",
       "source": "publish_samal.py"
     }
   }

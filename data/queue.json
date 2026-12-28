@@ -1290,8 +1290,20 @@
       "link_codes": [
         "jHFdxyXk3U"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029",
+      "published_at": "2026-12-28T05:31:24Z",
+      "published_at_kst": "2026-12-28T14:31:24+09:00",
+      "post_id": "18086522990375135",
+      "permalink": "https://www.threads.com/@samal_lab/post/Dhewcqflid-",
+      "text_chars": 180,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "작아진 옷부터 바로 빼고, 내복·양말은 개수 세어보고, 방학 동안 입을 외출복 두 벌만 앞에 꺼내두면 됨. 겨울방학 옷은 다 준비됐어?\n방학 동안 입을 옷 볼 거면 로켓패션 키즈 셀렉트도 같이 보면 됨 ↓ https://link.coupang.com/a/jHFdxyXk3U",
+      "link_codes_used": [
+        "jHFdxyXk3U"
+      ],
+      "reply_post_id": "18387628510214122",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/Dhewdr3FlSg"
     },
     {
       "id": "2026-12-28-1600",
