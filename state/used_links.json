@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-28T21:00:56+09:00",
+  "updated_at": "2026-12-29T07:01:51+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -394,6 +394,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhfdBVnlnOK",
       "queue_id": "2026-12-28-2100",
       "title": "2026-12-28 21:00 · 자기 전 휴대폰 10분 줄이기",
+      "source": "publish_samal.py"
+    },
+    "jPYoQFmPBc": {
+      "url": "https://link.coupang.com/a/jPYoQFmPBc",
+      "label": "로켓프레시, 마트 기획전",
+      "used_at": "2026-12-29T07:01:51+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhghxbhiaBd",
+      "reply_url": "https://www.threads.com/@samal_lab/post/Dhghydbiedn",
+      "queue_id": "2026-12-29-0700",
+      "title": "2026-12-29 07:00 · 시든 채소 버리기 전에",
       "source": "publish_samal.py"
     }
   }

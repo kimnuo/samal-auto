@@ -1431,8 +1431,20 @@
       "link_codes": [
         "jPYoQFmPBc"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-28-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-28-auto-refill",
+      "published_at": "2026-12-28T22:01:38Z",
+      "published_at_kst": "2026-12-29T07:01:38+09:00",
+      "post_id": "17881512180582261",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhghxbhiaBd",
+      "text_chars": 163,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "상추·잎채소는 키친타월 깔고 밀폐용기에, 대파는 썰어서 냉동, 버섯은 종이봉투에 넣으면 됨. 씻어서 넣으면 더 빨리 물러지니 먹기 직전에 씻고. 냉장고에서 제일 먼저 상하는 채소는 뭐야?\n장볼 때 쓰는 로켓프레시 마트 기획전 쪽도 있음 ↓ https://link.coupang.com/a/jPYoQFmPBc",
+      "link_codes_used": [
+        "jPYoQFmPBc"
+      ],
+      "reply_post_id": "18143229694638166",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/Dhghydbiedn"
     },
     {
       "id": "2026-12-29-0830",
