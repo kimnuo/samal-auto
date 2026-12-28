@@ -1402,8 +1402,20 @@
       "link_codes": [
         "jPYmH8Aq5I"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029",
+      "published_at": "2026-12-28T12:00:45Z",
+      "published_at_kst": "2026-12-28T21:00:45+09:00",
+      "post_id": "18151884385603248",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhfdASfFnRr",
+      "text_chars": 162,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "충전기를 침대에서 먼 곳에 두고, 알람은 휴대폰 말고 시계로 맞추고, 자기 전 10분은 종이책이나 메모. 이 셋만 바꿔도 잘 때 손에 휴대폰이 안 잡힘. 자기 전에 휴대폰 몇 분 보는 편이야?\n침실 조명·공간 정리는 홈인테리어 추천 쪽에 있음 ↓ https://link.coupang.com/a/jPYmH8Aq5I",
+      "link_codes_used": [
+        "jPYmH8Aq5I"
+      ],
+      "reply_post_id": "17916716694669947",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhfdBVnlnOK"
     }
   ]
 }

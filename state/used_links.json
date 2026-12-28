@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-28T19:01:37+09:00",
+  "updated_at": "2026-12-28T21:00:56+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -384,6 +384,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhfPXfEFpbR",
       "queue_id": "2026-12-28-1900",
       "title": "2026-12-28 19:00 · 월요일 저녁 10분 요리",
+      "source": "publish_samal.py"
+    },
+    "jPYmH8Aq5I": {
+      "url": "https://link.coupang.com/a/jPYmH8Aq5I",
+      "label": "홈인테리어, 공간별 인테리어 추천",
+      "used_at": "2026-12-28T21:00:56+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhfdASfFnRr",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhfdBVnlnOK",
+      "queue_id": "2026-12-28-2100",
+      "title": "2026-12-28 21:00 · 자기 전 휴대폰 10분 줄이기",
       "source": "publish_samal.py"
     }
   }
