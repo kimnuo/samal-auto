@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-23T21:01:45+09:00",
+  "updated_at": "2026-12-28T10:01:35+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -314,6 +314,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhSlJO_kcEg",
       "queue_id": "2026-12-23-2100",
       "title": "2026-12-23 21:00 · 연말 대청소는 욕실부터",
+      "source": "publish_samal.py"
+    },
+    "jNzPwkhT9E": {
+      "url": "https://link.coupang.com/a/jNzPwkhT9E",
+      "label": "골드박스 (간편 링크 · 매일 바뀌는 특가)",
+      "used_at": "2026-12-28T10:01:35+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DheRjHlkdjM",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DheRj_pke6z",
+      "queue_id": "2026-12-28-1000",
+      "title": "2026-12-28 10:00 · 연말 영수증 정리 10분",
       "source": "publish_samal.py"
     }
   }

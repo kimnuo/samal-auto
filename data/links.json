@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-28T08:34:00+09:00",
+  "updated_at": "2026-12-28T10:01:35+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -667,14 +667,16 @@
       "category": "general",
       "label": "골드박스 (간편 링크 · 매일 바뀌는 특가)",
       "status": "used",
-      "used_at": "2026-12-27T21:05:00+09:00",
+      "used_at": "2026-12-28T10:01:35+09:00",
       "verified_mlp": true,
       "landing_type": "mlp",
       "landing_id": 3712,
       "event_id": null,
       "expires_at": "",
       "added_at": "2026-12-26T22:57:00+09:00",
-      "used_post_id": "2026-12-27-2100"
+      "used_post_id": "2026-12-27-2100",
+      "used_in": "2026-12-28-1000",
+      "post_url": "https://www.threads.com/@samal_lab/post/DheRjHlkdjM"
     },
     {
       "code": "jNArK4gIsm",

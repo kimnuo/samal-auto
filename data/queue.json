@@ -1206,8 +1206,20 @@
       "link_codes": [
         "jNzPwkhT9E"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029",
+      "published_at": "2026-12-28T01:01:22Z",
+      "published_at_kst": "2026-12-28T10:01:22+09:00",
+      "post_id": "18252660046314716",
+      "permalink": "https://www.threads.com/@samal_lab/post/DheRjHlkdjM",
+      "text_chars": 156,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "카드 앱에서 올해 의료비·교육비 결제 내역 확인하고, 종이 영수증은 사진 찍어 폴더 하나에 모으고, 안경·교복처럼 따로 챙기는 영수증도 체크. 정확한 공제 기준은 국세청 안내 꼭 확인하고. 영수증 아직 지갑에 그대로 있는 사람 있지?\n이번 주 골드박스 특가는 여기 ↓ https://link.coupang.com/a/jNzPwkhT9E",
+      "link_codes_used": [
+        "jNzPwkhT9E"
+      ],
+      "reply_post_id": "18155364472575227",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DheRj_pke6z"
     },
     {
       "id": "2026-12-28-1130",
