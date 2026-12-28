@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-28T10:01:35+09:00",
+  "updated_at": "2026-12-28T11:31:29+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -324,6 +324,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DheRj_pke6z",
       "queue_id": "2026-12-28-1000",
       "title": "2026-12-28 10:00 · 연말 영수증 정리 10분",
+      "source": "publish_samal.py"
+    },
+    "jHE2FGcKyq": {
+      "url": "https://link.coupang.com/a/jHE2FGcKyq",
+      "label": "로켓패션 5늘 9매각",
+      "used_at": "2026-12-28T11:31:29+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/Dheb1qHmwQm",
+      "reply_url": "https://www.threads.com/@samal_lab/post/Dheb2pKG3lp",
+      "queue_id": "2026-12-28-1130",
+      "title": "2026-12-28 11:30 · 연말 모임 옷, 하나만 바꾸기",
       "source": "publish_samal.py"
     }
   }

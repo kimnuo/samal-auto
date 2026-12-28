@@ -1234,8 +1234,20 @@
       "link_codes": [
         "jHE2FGcKyq"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029",
+      "published_at": "2026-12-28T02:31:18Z",
+      "published_at_kst": "2026-12-28T11:31:18+09:00",
+      "post_id": "18660430441049922",
+      "permalink": "https://www.threads.com/@samal_lab/post/Dheb1qHmwQm",
+      "text_chars": 173,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "평소 니트에 액세서리 하나 얹거나, 어두운 바지에 밝은 색 머플러 하나, 아니면 신발만 깔끔한 걸로 바꾸면 됨. 연말 모임엔 새로 사 입어, 있는 걸로 버텨?\n연말 모임 옷 볼 때 로켓패션 쪽 기획전도 같이 보면 됨 ↓ https://link.coupang.com/a/jHE2FGcKyq",
+      "link_codes_used": [
+        "jHE2FGcKyq"
+      ],
+      "reply_post_id": "18106125122386072",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/Dheb2pKG3lp"
     },
     {
       "id": "2026-12-28-1300",
