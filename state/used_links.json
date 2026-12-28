@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-28T11:31:29+09:00",
+  "updated_at": "2026-12-28T13:01:14+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -334,6 +334,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/Dheb2pKG3lp",
       "queue_id": "2026-12-28-1130",
       "title": "2026-12-28 11:30 · 연말 모임 옷, 하나만 바꾸기",
+      "source": "publish_samal.py"
+    },
+    "jPXVV6GY6S": {
+      "url": "https://link.coupang.com/a/jPXVV6GY6S",
+      "label": "가전디지털, 연말 어워즈 SALE",
+      "used_at": "2026-12-28T13:01:14+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhemGrfjefo",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhemIA8jdMi",
+      "queue_id": "2026-12-28-1300",
+      "title": "2026-12-28 13:00 · 점심시간 5분 스트레칭",
       "source": "publish_samal.py"
     }
   }

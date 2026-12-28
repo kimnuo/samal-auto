@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-28T11:31:29+09:00",
+  "updated_at": "2026-12-28T13:01:14+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -730,13 +730,16 @@
       "label": "가전디지털, 연말 어워즈 SALE",
       "category": "appliance",
       "event_id": 4757,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "landing_url": "https://www.coupang.com/mlp/web/mlp-landing-page?landingId=5988",
       "landing_type": "mlp",
       "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (~2026-12-30)",
       "recyclable": true,
-      "end_date": "2026-12-30"
+      "end_date": "2026-12-30",
+      "used_at": "2026-12-28T13:01:14+09:00",
+      "used_in": "2026-12-28-1300",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhemGrfjefo"
     },
     {
       "code": "jPXYDOMRWe",

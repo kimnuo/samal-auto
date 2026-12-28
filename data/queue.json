@@ -1262,8 +1262,20 @@
       "link_codes": [
         "jPXVV6GY6S"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029",
+      "published_at": "2026-12-28T04:01:03Z",
+      "published_at_kst": "2026-12-28T13:01:03+09:00",
+      "post_id": "18482589832190039",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhemGrfjefo",
+      "text_chars": 135,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "목은 천천히 좌우로 10초씩, 어깨는 뒤로 크게 10번 돌리기, 허리는 의자 잡고 상체 숙이기 10초. 앉기 전에 5분이면 됨. 오늘 제일 뻐근한 곳은 어디야?\n연말 가전·마사지 특가 모아놓은 곳도 여기 있음 ↓ https://link.coupang.com/a/jPXVV6GY6S",
+      "link_codes_used": [
+        "jPXVV6GY6S"
+      ],
+      "reply_post_id": "17923220139470099",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhemIA8jdMi"
     },
     {
       "id": "2026-12-28-1430",
