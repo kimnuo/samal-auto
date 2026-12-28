@@ -1374,8 +1374,20 @@
       "link_codes": [
         "jPYgRSC4T6"
       ],
-      "status": "pending",
-      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029"
+      "status": "published",
+      "source": "slack:#제작-실행(C0CU85X1YS1) ts 1797990304.924029",
+      "published_at": "2026-12-28T10:01:26Z",
+      "published_at_kst": "2026-12-28T19:01:26+09:00",
+      "post_id": "17984971583921213",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhfPWIhFpEx",
+      "text_chars": 148,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "냉동 밥에 달걀, 김치 넣으면 김치볶음밥. 남은 채소에 라면사리 넣으면 볶음면. 설거지는 팬 하나면 끝임. 월요일 저녁 단골 메뉴는 뭐야?\n오늘 뭐 먹을지 고민되면 로켓프레시 메뉴 추천도 참고 ↓ https://link.coupang.com/a/jPYgRSC4T6",
+      "link_codes_used": [
+        "jPYgRSC4T6"
+      ],
+      "reply_post_id": "18399683434231155",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhfPXfEFpbR"
     },
     {
       "id": "2026-12-28-2100",

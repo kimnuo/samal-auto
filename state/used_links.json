@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-28T17:31:09+09:00",
+  "updated_at": "2026-12-28T19:01:37+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -374,6 +374,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhfFA21m4-5",
       "queue_id": "2026-12-28-1730",
       "title": "2026-12-28 17:30 · 반려 소동물 겨울나기",
+      "source": "publish_samal.py"
+    },
+    "jPYgRSC4T6": {
+      "url": "https://link.coupang.com/a/jPYgRSC4T6",
+      "label": "로켓프레시, 오늘 메뉴 추천!",
+      "used_at": "2026-12-28T19:01:37+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhfPWIhFpEx",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhfPXfEFpbR",
+      "queue_id": "2026-12-28-1900",
+      "title": "2026-12-28 19:00 · 월요일 저녁 10분 요리",
       "source": "publish_samal.py"
     }
   }
