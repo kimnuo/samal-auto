@@ -1459,8 +1459,20 @@
       "link_codes": [
         "jPYapQUs7E"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-28-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-28-auto-refill",
+      "published_at": "2026-12-28T23:32:04Z",
+      "published_at_kst": "2026-12-29T08:32:04+09:00",
+      "post_id": "18069784733546839",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhgsHOUiUo0",
+      "text_chars": 142,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "날짜부터 정하고 교통 → 숙소 순으로 잡으면 됨. 연휴 기차표는 금방 빠지니 탈 것부터 확인하고, 하루 이틀만 가도 가까운 곳이면 충분함. 새해 첫 여행은 어디로 가고 싶어?\n가볍게 볼 거면 쿠팡트래블 오늘의 티켓 특가 쪽도 있음 ↓ https://link.coupang.com/a/jPYapQUs7E",
+      "link_codes_used": [
+        "jPYapQUs7E"
+      ],
+      "reply_post_id": "17967343518254723",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhgsIyOCV2S"
     },
     {
       "id": "2026-12-29-1000",

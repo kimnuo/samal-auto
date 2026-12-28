@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-29T07:01:51+09:00",
+  "updated_at": "2026-12-29T08:32:17+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -404,6 +404,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/Dhghydbiedn",
       "queue_id": "2026-12-29-0700",
       "title": "2026-12-29 07:00 · 시든 채소 버리기 전에",
+      "source": "publish_samal.py"
+    },
+    "jPYapQUs7E": {
+      "url": "https://link.coupang.com/a/jPYapQUs7E",
+      "label": "쿠팡트래블, 오늘의 티켓 특가",
+      "used_at": "2026-12-29T08:32:17+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhgsHOUiUo0",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhgsIyOCV2S",
+      "queue_id": "2026-12-29-0830",
+      "title": "2026-12-29 08:30 · 새해 첫 여행 아직이면",
       "source": "publish_samal.py"
     }
   }
