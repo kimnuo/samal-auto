@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-28T16:00:58+09:00",
+  "updated_at": "2026-12-28T17:31:09+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -290,11 +290,14 @@
       "label": "관상어/소동물 용품 기획전",
       "category": "pets",
       "event_id": 2746,
-      "status": "available",
+      "status": "used",
       "verified_mlp": false,
       "needs_landing_check": true,
       "note": "R06 A안 #8 · 12/28 17:30 대기열 배정",
-      "recyclable": true
+      "recyclable": true,
+      "used_at": "2026-12-28T17:31:09+09:00",
+      "used_in": "2026-12-28-1730",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhfFAOam78N"
     },
     {
       "code": "jJXTLcwaVo",

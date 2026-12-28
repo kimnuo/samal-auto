@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-28T16:00:58+09:00",
+  "updated_at": "2026-12-28T17:31:09+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -364,6 +364,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/Dhe6smdFnzG",
       "queue_id": "2026-12-28-1600",
       "title": "2026-12-28 16:00 · 새해 다짐 실패하지 않는 법",
+      "source": "publish_samal.py"
+    },
+    "jHE8n7NPFc": {
+      "url": "https://link.coupang.com/a/jHE8n7NPFc",
+      "label": "관상어/소동물 용품 기획전",
+      "used_at": "2026-12-28T17:31:09+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhfFAOam78N",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhfFA21m4-5",
+      "queue_id": "2026-12-28-1730",
+      "title": "2026-12-28 17:30 · 반려 소동물 겨울나기",
       "source": "publish_samal.py"
     }
   }
