@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-28T14:31:34+09:00",
+  "updated_at": "2026-12-28T16:00:58+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -354,6 +354,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/Dhewdr3FlSg",
       "queue_id": "2026-12-28-1430",
       "title": "2026-12-28 14:30 · 겨울방학 아이 옷 정리",
+      "source": "publish_samal.py"
+    },
+    "jPXUaJ6YdE": {
+      "url": "https://link.coupang.com/a/jPXUaJ6YdE",
+      "label": "도서/완구, 해리포터 & 쿠팡플레이",
+      "used_at": "2026-12-28T16:00:58+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/Dhe6r2TFvDv",
+      "reply_url": "https://www.threads.com/@samal_lab/post/Dhe6smdFnzG",
+      "queue_id": "2026-12-28-1600",
+      "title": "2026-12-28 16:00 · 새해 다짐 실패하지 않는 법",
       "source": "publish_samal.py"
     }
   }
