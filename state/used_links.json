@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-29T16:01:27+09:00",
+  "updated_at": "2026-12-29T17:30:52+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -464,6 +464,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/Dhhfi5blay3",
       "queue_id": "2026-12-29-1600",
       "title": "2026-12-29 16:00 · 연말 호텔 검색하다 창 닫은 이유",
+      "source": "publish_samal.py"
+    },
+    "jPYeAqOVlA": {
+      "url": "https://link.coupang.com/a/jPYeAqOVlA",
+      "label": "로켓프레시, 1일 1특가",
+      "used_at": "2026-12-29T17:30:52+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhhpxT5Fr3u",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhhpyOEFvwl",
+      "queue_id": "2026-12-29-1730",
+      "title": "2026-12-29 17:30 · 퇴근길에 저녁 메뉴 정하기",
       "source": "publish_samal.py"
     }
   }

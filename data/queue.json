@@ -1627,8 +1627,20 @@
       "link_codes": [
         "jPYeAqOVlA"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-28-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-28-auto-refill",
+      "published_at": "2026-12-29T08:30:45Z",
+      "published_at_kst": "2026-12-29T17:30:45+09:00",
+      "post_id": "18122717606042961",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhhpxT5Fr3u",
+      "text_chars": 151,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "그날 먹을 메뉴 하나만 정하고 재료 2~3개만 사면 마트에 오래 안 서 있어도 됨. 국물 메뉴면 채소 한 봉지, 고기면 구울 채소 하나면 끝. 오늘 저녁은 뭐 먹을 거야?\n아직 못 정했으면 로켓프레시 1일 1특가 쪽부터 훑어봐도 됨 ↓ https://link.coupang.com/a/jPYeAqOVlA",
+      "link_codes_used": [
+        "jPYeAqOVlA"
+      ],
+      "reply_post_id": "18491220157112629",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhhpyOEFvwl"
     },
     {
       "id": "2026-12-29-1900",
