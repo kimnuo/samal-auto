@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-29T21:01:35+09:00",
+  "updated_at": "2026-12-29T23:08:48+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -59,7 +59,7 @@
       "status": "used",
       "verified_mlp": true,
       "needs_landing_check": false,
-      "note": "R02 기획전 미사용 (상시, 신규) · 12/24 17:30 QA 배정",
+      "note": "R02 기획전 미사용 (상시, 신규) · 12/24 17:30 QA 배정 · 12/30 19:00 재사용 배정(3일 쿨다운 경과)",
       "used_at": "2026-12-23T16:01:33+09:00",
       "used_in": "2026-12-23-1600",
       "post_url": "https://www.threads.com/@samal_lab/post/DhSCxF7G9An",
@@ -74,7 +74,7 @@
       "status": "used",
       "verified_mlp": true,
       "needs_landing_check": false,
-      "note": "R02 기획전 미사용 (상시, 신규) · 12/24 16:00 QA 배정. R06 A안 #9 jHFaRLebts와 동일 기획전(택1)",
+      "note": "R02 기획전 미사용 (상시, 신규) · 12/24 16:00 QA 배정. R06 A안 #9 jHFaRLebts와 동일 기획전(택1) · 12/30 14:30 재사용 배정(3일 쿨다운 경과)",
       "used_at": "2026-12-23T19:01:34+09:00",
       "used_in": "2026-12-23-1900",
       "post_url": "https://www.threads.com/@samal_lab/post/DhSXXXhlgfs",
@@ -433,7 +433,7 @@
       "recyclable": true,
       "verified_mlp": true,
       "needs_landing_check": false,
-      "note": "12/24 신규 발급 · 상시",
+      "note": "12/24 신규 발급 · 상시 · 12/30 21:00 재사용 배정(3일 쿨다운 경과)",
       "used_at": "2026-12-25T07:04:00+09:00",
       "used_in": "2026-12-25-0700",
       "post_url": "https://www.threads.com/@samal_lab/post/DhWOysIEpkr"
@@ -640,7 +640,8 @@
       "landing_id": 3341,
       "event_id": 3983,
       "expires_at": "",
-      "added_at": "2026-12-26T22:57:00+09:00"
+      "added_at": "2026-12-26T22:57:00+09:00",
+      "note": "12/30 11:30 대기열 배정"
     },
     {
       "code": "jNzqZQ4Sbs",
@@ -780,7 +781,7 @@
       "verified_mlp": true,
       "landing_url": "https://pages.coupang.com/p/166777",
       "landing_type": "pages",
-      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시)",
+      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시) · 12/30 10:00 대기열 배정",
       "recyclable": true
     },
     {
@@ -793,7 +794,7 @@
       "verified_mlp": true,
       "landing_url": "https://pages.coupang.com/p/165892",
       "landing_type": "pages",
-      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시)",
+      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시) · 12/30 17:30 대기열 배정",
       "recyclable": true
     },
     {
@@ -872,7 +873,7 @@
       "verified_mlp": true,
       "landing_url": "https://pages.coupang.com/p/162752",
       "landing_type": "pages",
-      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시)",
+      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시) · 12/30 08:30 대기열 배정",
       "recyclable": true
     },
     {
@@ -901,7 +902,7 @@
       "verified_mlp": true,
       "landing_url": "https://pages.coupang.com/p/132859",
       "landing_type": "pages",
-      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시)",
+      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시) · 12/30 07:00 대기열 배정",
       "recyclable": true
     },
     {
@@ -946,7 +947,7 @@
       "verified_mlp": true,
       "landing_url": "https://pages.coupang.com/p/113731",
       "landing_type": "pages",
-      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시)",
+      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시) · 12/30 13:00 대기열 배정",
       "recyclable": true
     },
     {
@@ -991,7 +992,7 @@
       "verified_mlp": true,
       "landing_url": "https://pages.coupang.com/p/110128",
       "landing_type": "pages",
-      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시)",
+      "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시) · 12/30 16:00 대기열 배정",
       "recyclable": true
     },
     {
