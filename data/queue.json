@@ -1571,8 +1571,20 @@
       "link_codes": [
         "jPX43PwOOW"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-28-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-28-auto-refill",
+      "published_at": "2026-12-29T05:31:31Z",
+      "published_at_kst": "2026-12-29T14:31:31+09:00",
+      "post_id": "17925562167536544",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhhVQMJFbor",
+      "text_chars": 176,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "윈도우로 갈 거면 CPU 세대랑 램부터 봐야 함. 한글·엑셀 위주면 8GB로도 돌아가지만 창을 여러 개 띄우면 16GB가 편하고, 들고 다닐 거면 무게도 중요함. 지금 쓰는 노트북은 윈도우야, 다른 거야?\nWindows 노트북은 가전디지털 Windows 인기 노트북 기획전 쪽에 모여 있음 ↓ https://link.coupang.com/a/jPX43PwOOW",
+      "link_codes_used": [
+        "jPX43PwOOW"
+      ],
+      "reply_post_id": "18479971480141737",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhhVRfIlaHE"
     },
     {
       "id": "2026-12-29-1600",

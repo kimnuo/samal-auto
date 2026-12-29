@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-29T13:03:31+09:00",
+  "updated_at": "2026-12-29T14:31:41+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -444,6 +444,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhhLLi3m10R",
       "queue_id": "2026-12-29-1300",
       "title": "2026-12-29 13:00 · 점심시간, 오늘만 제대로",
+      "source": "publish_samal.py"
+    },
+    "jPX43PwOOW": {
+      "url": "https://link.coupang.com/a/jPX43PwOOW",
+      "label": "가전디지털, Windows 인기 노트북 기획전",
+      "used_at": "2026-12-29T14:31:41+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhhVQMJFbor",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhhVRfIlaHE",
+      "queue_id": "2026-12-29-1430",
+      "title": "2026-12-29 14:30 · 윈도우 노트북 계속 쓰는 이유",
       "source": "publish_samal.py"
     }
   }
