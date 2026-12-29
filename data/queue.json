@@ -1683,8 +1683,20 @@
       "link_codes": [
         "jPX6moeTqS"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-28-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-28-auto-refill",
+      "published_at": "2026-12-29T12:01:22Z",
+      "published_at_kst": "2026-12-29T21:01:22+09:00",
+      "post_id": "17999779113061934",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhiB3o9Fcpj",
+      "text_chars": 164,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "안 사고 구경만 해도 재밌지만, 살 거면 일주일 뒤에도 입을 옷인지부터 봐야 함. 연말에 받은 옷 중 안 입는 건 한 번 정리하고, 새로 살 땐 매일 나가는 아우터·가방처럼 손이 자주 가는 것부터. 자기 전에 옷 앱 자주 켜는 편이야?\n럭셔리 브랜드 구경은 쿠팡 R.LUX 럭셔리 패션 SALE 쪽에도 있음 ↓ https://link.coupang.com/a/jPX6moeTqS",
+      "link_codes_used": [
+        "jPX6moeTqS"
+      ],
+      "reply_post_id": "18139836565673417",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhiB419FX0T"
     }
   ]
 }
