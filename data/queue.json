@@ -1599,8 +1599,20 @@
       "link_codes": [
         "jPX7i8DCwK"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-28-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-28-auto-refill",
+      "published_at": "2026-12-29T07:01:17Z",
+      "published_at_kst": "2026-12-29T16:01:17+09:00",
+      "post_id": "17921995503539870",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhhfiDOFWf1",
+      "text_chars": 139,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "연말·연휴 숙소는 날짜가 확정되면 위치·주차·조식 포함 여부부터 보고, 취소 규정도 같이 확인해야 함. 하루만 묵어도 평일로 잡으면 선택지가 넓음. 올해 마지막 호캉스는 어디 생각 중이야?\n호텔·리조트는 쿠팡트래블 롯데 브랜드관 쪽도 있음 ↓ https://link.coupang.com/a/jPX7i8DCwK",
+      "link_codes_used": [
+        "jPX7i8DCwK"
+      ],
+      "reply_post_id": "18137068357702935",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/Dhhfi5blay3"
     },
     {
       "id": "2026-12-29-1730",

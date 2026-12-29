@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-29T14:31:41+09:00",
+  "updated_at": "2026-12-29T16:01:27+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -454,6 +454,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhhVRfIlaHE",
       "queue_id": "2026-12-29-1430",
       "title": "2026-12-29 14:30 · 윈도우 노트북 계속 쓰는 이유",
+      "source": "publish_samal.py"
+    },
+    "jPX7i8DCwK": {
+      "url": "https://link.coupang.com/a/jPX7i8DCwK",
+      "label": "쿠팡트래블, 롯데 브랜드관",
+      "used_at": "2026-12-29T16:01:27+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhhfiDOFWf1",
+      "reply_url": "https://www.threads.com/@samal_lab/post/Dhhfi5blay3",
+      "queue_id": "2026-12-29-1600",
+      "title": "2026-12-29 16:00 · 연말 호텔 검색하다 창 닫은 이유",
       "source": "publish_samal.py"
     }
   }
