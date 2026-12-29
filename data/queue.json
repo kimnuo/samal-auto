@@ -1487,8 +1487,20 @@
       "link_codes": [
         "jPXYDOMRWe"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-28-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-28-auto-refill",
+      "published_at": "2026-12-29T01:01:33Z",
+      "published_at_kst": "2026-12-29T10:01:33+09:00",
+      "post_id": "18115200194185093",
+      "permalink": "https://www.threads.com/@samal_lab/post/Dhg2W_ZjV5K",
+      "text_chars": 132,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "물은 매일 새로 갈고, 물통은 2~3일에 한 번 헹구고 일주일에 한 번쯤 식초물로 닦아야 함. 실내 습도는 40~60% 정도가 적당하고, 창문에 물방울이 맺힐 만큼 틀면 과함. 우리 집 가습기는 며칠에 한 번 비워?\n가습기·공기청정기 보려면 가전디지털 샤오미 쪽도 있음 ↓ https://link.coupang.com/a/jPXYDOMRWe",
+      "link_codes_used": [
+        "jPXYDOMRWe"
+      ],
+      "reply_post_id": "18046120877848375",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/Dhg2YOwjVj6"
     },
     {
       "id": "2026-12-29-1130",

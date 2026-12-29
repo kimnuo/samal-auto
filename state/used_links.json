@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-29T08:32:17+09:00",
+  "updated_at": "2026-12-29T10:01:45+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -414,6 +414,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhgsIyOCV2S",
       "queue_id": "2026-12-29-0830",
       "title": "2026-12-29 08:30 · 새해 첫 여행 아직이면",
+      "source": "publish_samal.py"
+    },
+    "jPXYDOMRWe": {
+      "url": "https://link.coupang.com/a/jPXYDOMRWe",
+      "label": "가전디지털, 샤오미",
+      "used_at": "2026-12-29T10:01:45+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/Dhg2W_ZjV5K",
+      "reply_url": "https://www.threads.com/@samal_lab/post/Dhg2YOwjVj6",
+      "queue_id": "2026-12-29-1000",
+      "title": "2026-12-29 10:00 · 가습기 물통 안 씻고 쓰면",
       "source": "publish_samal.py"
     }
   }

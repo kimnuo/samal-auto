@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-29T08:32:17+09:00",
+  "updated_at": "2026-12-29T10:01:45+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -756,13 +756,16 @@
       "label": "가전디지털, 샤오미",
       "category": "appliance",
       "event_id": 4752,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "landing_url": "https://shop.coupang.com/A01321495/318537",
       "landing_type": "shop",
       "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (~2026-12-30)",
       "recyclable": true,
-      "end_date": "2026-12-30"
+      "end_date": "2026-12-30",
+      "used_at": "2026-12-29T10:01:45+09:00",
+      "used_in": "2026-12-29-1000",
+      "post_url": "https://www.threads.com/@samal_lab/post/Dhg2W_ZjV5K"
     },
     {
       "code": "jPXZ0CUHf2",
