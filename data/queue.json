@@ -1712,8 +1712,20 @@
       "link_codes": [
         "jPYbXAKeUS"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-29-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-29-auto-refill",
+      "published_at": "2026-12-29T22:02:29Z",
+      "published_at_kst": "2026-12-30T07:02:29+09:00",
+      "post_id": "18106551101075644",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhjGqVYG7PX",
+      "text_chars": 133,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "31일은 오전만 하고 문을 닫는 곳이 많아서, 우유·계란·두부 같은 기본 재료와 채소·고기부터 미리 채워두면 됨. 오래 두는 건 냉동실로 옮기고 냉장 칸은 먹는 순서대로 앞에 두면 버리는 것도 줄어듦. 연말에 꼭 사두는 거 있어?\n연말 장보기는 로켓프레시 프리미엄 프레시 쪽도 있음 ↓ https://link.coupang.com/a/jPYbXAKeUS",
+      "link_codes_used": [
+        "jPYbXAKeUS"
+      ],
+      "reply_post_id": "18124160270000242",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhjGrhXm2u0"
     },
     {
       "id": "2026-12-30-0830",
