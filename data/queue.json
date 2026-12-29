@@ -1515,8 +1515,20 @@
       "link_codes": [
         "jPXMMRd7Uy"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-28-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-28-auto-refill",
+      "published_at": "2026-12-29T02:30:59Z",
+      "published_at_kst": "2026-12-29T11:30:59+09:00",
+      "post_id": "17961415893324153",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhhAl3SEat_",
+      "text_chars": 150,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "매장 대신 앱에서 새로 들어온 브랜드부터 훑어보면 시간이 아낌. 옷을 살 때는 매일 손이 가는 니트·가디건·맨투맨 위주로 보면 안 입는 옷이 덜 생김. 겨울 옷장에서 제일 안 입는 옷은 뭐야?\n새로 문 연 곳은 로켓패션 Balun 그랜드 오픈 쪽에 있음 ↓ https://link.coupang.com/a/jPXMMRd7Uy",
+      "link_codes_used": [
+        "jPXMMRd7Uy"
+      ],
+      "reply_post_id": "17926351995241131",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhhAnO-kcG8"
     },
     {
       "id": "2026-12-29-1300",

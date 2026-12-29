@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-29T10:01:45+09:00",
+  "updated_at": "2026-12-29T11:31:14+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -708,13 +708,16 @@
       "label": "로켓패션, Balun 그랜드 오픈",
       "category": "fashion",
       "event_id": 4806,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "landing_url": "https://pages.coupang.com/p/180795",
       "landing_type": "pages",
       "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (~2027-01-03)",
       "recyclable": true,
-      "end_date": "2027-01-03"
+      "end_date": "2027-01-03",
+      "used_at": "2026-12-29T11:31:14+09:00",
+      "used_in": "2026-12-29-1130",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhhAl3SEat_"
     },
     {
       "code": "jPXUaJ6YdE",

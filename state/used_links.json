@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-29T10:01:45+09:00",
+  "updated_at": "2026-12-29T11:31:14+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -424,6 +424,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/Dhg2YOwjVj6",
       "queue_id": "2026-12-29-1000",
       "title": "2026-12-29 10:00 · 가습기 물통 안 씻고 쓰면",
+      "source": "publish_samal.py"
+    },
+    "jPXMMRd7Uy": {
+      "url": "https://link.coupang.com/a/jPXMMRd7Uy",
+      "label": "로켓패션, Balun 그랜드 오픈",
+      "used_at": "2026-12-29T11:31:14+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhhAl3SEat_",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhhAnO-kcG8",
+      "queue_id": "2026-12-29-1130",
+      "title": "2026-12-29 11:30 · 옷 보러 나갔다 지쳐 나온 날",
       "source": "publish_samal.py"
     }
   }
