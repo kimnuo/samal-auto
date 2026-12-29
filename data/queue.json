@@ -1655,8 +1655,20 @@
       "link_codes": [
         "jPX2EdxA1k"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-28-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-28-auto-refill",
+      "published_at": "2026-12-29T10:01:32Z",
+      "published_at_kst": "2026-12-29T19:01:32+09:00",
+      "post_id": "18148705930718719",
+      "permalink": "https://www.threads.com/@samal_lab/post/Dhh0Ju9kZmm",
+      "text_chars": 149,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "먼저 저장공간이 꽉 찼는지, 시작 프로그램이 몇 개인지 확인해 봐야 함. 그 둘만 정리해도 빨라지는 경우가 있음. 배터리도 2시간을 못 가면 새로 보는 쪽이 나을 때가 있음. 지금 노트북은 몇 년 썼어?\n새로 볼 거면 가전디지털 인텔 노트북 기획전 쪽도 있음 ↓ https://link.coupang.com/a/jPX2EdxA1k",
+      "link_codes_used": [
+        "jPX2EdxA1k"
+      ],
+      "reply_post_id": "17917806618488449",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/Dhh0LJ_kXhw"
     },
     {
       "id": "2026-12-29-2100",
