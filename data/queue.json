@@ -1740,8 +1740,20 @@
       "link_codes": [
         "jPX8JQZD3s"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-29-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-29-auto-refill",
+      "published_at": "2026-12-29T23:31:46Z",
+      "published_at_kst": "2026-12-30T08:31:46+09:00",
+      "post_id": "18126237232997937",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhjQ4I_mqBV",
+      "text_chars": 141,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "연말·연휴는 수요가 몰려 비싸고, 1월 둘째 주부터 비수기라 가격이 내려감. 날짜가 붙으면 숙소부터 보고, 기차·버스는 예매 열리는 날을 챙기면 됨. 1월에 가고 싶은 곳 있어?\n쿠팡트래블 여행 카테고리 쪽도 있음 ↓ https://link.coupang.com/a/jPX8JQZD3s",
+      "link_codes_used": [
+        "jPX8JQZD3s"
+      ],
+      "reply_post_id": "18137158469482609",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhjQ5a3mv1I"
     },
     {
       "id": "2026-12-30-1000",
