@@ -1543,8 +1543,20 @@
       "link_codes": [
         "jPYc9Tua9Q"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-28-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-28-auto-refill",
+      "published_at": "2026-12-29T04:03:20Z",
+      "published_at_kst": "2026-12-29T13:03:20+09:00",
+      "post_id": "17931369054200658",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhhLKcqmwl3",
+      "text_chars": 146,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "매일 먹던 메뉴 말고, 이번 주 한 끼는 평소보다 재료를 좀 더 챙겨서 먹어봐도 됨. 국물 요리에 신선한 재료 하나만 곁들여도 달라짐. 오늘 점심은 뭐 먹을 거야?\n신선한 재료 고르기 귀찮으면 로켓프레시 Fresh 미식회 쪽도 있음 ↓ https://link.coupang.com/a/jPYc9Tua9Q",
+      "link_codes_used": [
+        "jPYc9Tua9Q"
+      ],
+      "reply_post_id": "18159541453545385",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhhLLi3m10R"
     },
     {
       "id": "2026-12-29-1430",

@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-29T11:31:14+09:00",
+  "updated_at": "2026-12-29T13:03:31+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -434,6 +434,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhhAnO-kcG8",
       "queue_id": "2026-12-29-1130",
       "title": "2026-12-29 11:30 · 옷 보러 나갔다 지쳐 나온 날",
+      "source": "publish_samal.py"
+    },
+    "jPYc9Tua9Q": {
+      "url": "https://link.coupang.com/a/jPYc9Tua9Q",
+      "label": "로켓프레시, Fresh 미식회",
+      "used_at": "2026-12-29T13:03:31+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhhLKcqmwl3",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhhLLi3m10R",
+      "queue_id": "2026-12-29-1300",
+      "title": "2026-12-29 13:00 · 점심시간, 오늘만 제대로",
       "source": "publish_samal.py"
     }
   }

@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-29T11:31:14+09:00",
+  "updated_at": "2026-12-29T13:03:31+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -898,12 +898,15 @@
       "label": "로켓프레시, Fresh 미식회",
       "category": "food",
       "event_id": 3650,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "landing_url": "https://pages.coupang.com/p/159715",
       "landing_type": "pages",
       "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시)",
-      "recyclable": true
+      "recyclable": true,
+      "used_at": "2026-12-29T13:03:31+09:00",
+      "used_in": "2026-12-29-1300",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhhLKcqmwl3"
     },
     {
       "code": "jPYeAqOVlA",
