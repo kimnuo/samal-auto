@@ -1936,8 +1936,20 @@
       "link_codes": [
         "jGGKBLjFOS"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-29-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-29-auto-refill",
+      "published_at": "2026-12-30T10:00:45Z",
+      "published_at_kst": "2026-12-30T19:00:45+09:00",
+      "post_id": "18136696868299173",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhkY3FzHAZa",
+      "text_chars": 156,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "하루 15분, 같은 시간에 한 권씩 같이 읽어주면 습관이 붙기 쉬움. 아이가 좋아하는 주제의 시리즈부터 보여주고, 전집은 한 번에 다 꺼내지 말고 몇 권씩 돌려주는 게 오래 감. 방학 때 아이랑 뭐 하면서 보내는 중이야?\n유아·어린이 전집 쪽도 있음 ↓ https://link.coupang.com/a/jGGKBLjFOS",
+      "link_codes_used": [
+        "jGGKBLjFOS"
+      ],
+      "reply_post_id": "18084721394755893",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhkY4RYnOGQ"
     },
     {
       "id": "2026-12-30-2100",

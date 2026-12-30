@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-30T17:31:36+09:00",
+  "updated_at": "2026-12-30T19:00:56+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -60,9 +60,9 @@
       "verified_mlp": true,
       "needs_landing_check": false,
       "note": "R02 기획전 미사용 (상시, 신규) · 12/24 17:30 QA 배정 · 12/30 19:00 재사용 배정(3일 쿨다운 경과)",
-      "used_at": "2026-12-23T16:01:33+09:00",
-      "used_in": "2026-12-23-1600",
-      "post_url": "https://www.threads.com/@samal_lab/post/DhSCxF7G9An",
+      "used_at": "2026-12-30T19:00:56+09:00",
+      "used_in": "2026-12-30-1900",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhkY3FzHAZa",
       "recyclable": true
     },
     {
