@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-30T08:31:57+09:00",
+  "updated_at": "2026-12-30T10:02:05+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -514,6 +514,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhjQ5a3mv1I",
       "queue_id": "2026-12-30-0830",
       "title": "2026-12-30 08:30 · 1월 초에 떠나면 숙소값이 다른 이유",
+      "source": "publish_samal.py"
+    },
+    "jPXZ0CUHf2": {
+      "url": "https://link.coupang.com/a/jPXZ0CUHf2",
+      "label": "가전디지털, 신상특가",
+      "used_at": "2026-12-30T10:02:05+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhjbMYxHVNI",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhjbNZ5nVG4",
+      "queue_id": "2026-12-30-1000",
+      "title": "2026-12-30 10:00 · 오래 쓴 가전, 연말에 바꾸는 이유",
       "source": "publish_samal.py"
     }
   }

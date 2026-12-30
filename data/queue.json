@@ -1768,8 +1768,20 @@
       "link_codes": [
         "jPXZ0CUHf2"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-29-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-29-auto-refill",
+      "published_at": "2026-12-30T01:01:52Z",
+      "published_at_kst": "2026-12-30T10:01:52+09:00",
+      "post_id": "18359835976269059",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhjbMYxHVNI",
+      "text_chars": 135,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "수리비가 새 제품 가격의 절반을 넘으면 바꾸는 쪽이 나음. 세탁기·냉장고는 10년, 건조기·에어컨은 8년쯤을 기준으로 보면 됨. 연말엔 설치 일정이 밀리니 주문은 미리 하는 게 편하고. 올해 바꾼 가전 있어?\n가전디지털 신상특가 쪽도 있음 ↓ https://link.coupang.com/a/jPXZ0CUHf2",
+      "link_codes_used": [
+        "jPXZ0CUHf2"
+      ],
+      "reply_post_id": "18132962885488672",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhjbNZ5nVG4"
     },
     {
       "id": "2026-12-30-1130",
