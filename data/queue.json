@@ -1993,8 +1993,20 @@
       "link_codes": [
         "jT33qEWdEq"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)"
+      "status": "published",
+      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)",
+      "published_at": "2026-12-30T22:01:45Z",
+      "published_at_kst": "2026-12-31T07:01:45+09:00",
+      "post_id": "18124492376099707",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhlrXvpiaJ3",
+      "text_chars": 139,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "치약은 3개 묶음이 낱개보다 한 개당 가격이 쌈. 칫솔은 3개월에 한 번 갈고, 양치 끝나면 치약 입구만 물로 닦아 두면 굳지 않음. 칫솔은 얼마나 쓰고 바꿔?\n페리오 토탈7 프로 치약 120g 3개 ↓ https://link.coupang.com/a/jT33qEWdEq",
+      "link_codes_used": [
+        "jT33qEWdEq"
+      ],
+      "reply_post_id": "18041974805914975",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhlrY-2CdUB"
     },
     {
       "id": "2026-12-31-0830",

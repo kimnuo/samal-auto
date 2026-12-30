@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-30T21:01:23+09:00",
+  "updated_at": "2026-12-31T07:01:59+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -1037,7 +1037,7 @@
       "label": "페리오 토탈7 프로 치약 120g 3개",
       "category": "health",
       "event_id": null,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "needs_landing_check": false,
       "landing_type": "product",
@@ -1047,7 +1047,10 @@
       "price_won_20261230": 6470,
       "note": "2026-12-30 신규 발급 · 쿠팡파트너스 간편 링크(단품) · 302 → /vp/products/6908083021?itemId=19014340149 lptag=AF4412529 pageType=PRODUCT 확인 · 가격 6,470원(12/30 트래커 기준, 로켓배송) · 12/31 07:00 대기열 배정",
       "recyclable": true,
-      "added_at": "2026-12-30T20:35:25+09:00"
+      "added_at": "2026-12-30T20:35:25+09:00",
+      "used_at": "2026-12-31T07:01:59+09:00",
+      "used_in": "2026-12-31-0700",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhlrXvpiaJ3"
     },
     {
       "code": "jT35DTZBQq",

@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-30T21:01:23+09:00",
+  "updated_at": "2026-12-31T07:01:59+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -574,6 +574,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhkmqTCm63u",
       "queue_id": "2026-12-30-2100",
       "title": "2026-12-30 21:00 · 카페 줄 서는 대신 집에서 한 잔",
+      "source": "publish_samal.py"
+    },
+    "jT33qEWdEq": {
+      "url": "https://link.coupang.com/a/jT33qEWdEq",
+      "label": "페리오 토탈7 프로 치약 120g 3개",
+      "used_at": "2026-12-31T07:01:59+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhlrXvpiaJ3",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhlrY-2CdUB",
+      "queue_id": "2026-12-31-0700",
+      "title": "2026-12-31 07:00 · 올해 마지막 아침, 양치부터",
       "source": "publish_samal.py"
     }
   }
