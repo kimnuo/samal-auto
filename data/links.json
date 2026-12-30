@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-30T11:19:14+09:00",
+  "updated_at": "2026-12-30T13:01:05+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -954,12 +954,15 @@
       "label": "로켓프레시, 인기상품 총집합! BEST",
       "category": "food",
       "event_id": 3494,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "landing_url": "https://pages.coupang.com/p/113731",
       "landing_type": "pages",
       "note": "2026-12-28 신규 발급·브라우저 정상 랜딩 검증 완료 (종료일 미표시) · 12/30 13:00 대기열 배정",
-      "recyclable": true
+      "recyclable": true,
+      "used_at": "2026-12-30T13:01:05+09:00",
+      "used_in": "2026-12-30-1300",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhjvrOXnMNV"
     },
     {
       "code": "jPYgRSC4T6",

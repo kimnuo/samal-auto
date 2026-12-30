@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-30T11:19:14+09:00",
+  "updated_at": "2026-12-30T13:01:05+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -534,6 +534,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhjkCcwmvE_",
       "queue_id": "2026-12-30-1130",
       "title": "2026-12-30 11:30 · 사전예약, 알면 놓칠 게 없음",
+      "source": "publish_samal.py"
+    },
+    "jPYfMc6Ktg": {
+      "url": "https://link.coupang.com/a/jPYfMc6Ktg",
+      "label": "로켓프레시, 인기상품 총집합! BEST",
+      "used_at": "2026-12-30T13:01:05+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhjvrOXnMNV",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhjvsXHHDYM",
+      "queue_id": "2026-12-30-1300",
+      "title": "2026-12-30 13:00 · 연말 점심, 배달 기다리기 지칠 때",
       "source": "publish_samal.py"
     }
   }
