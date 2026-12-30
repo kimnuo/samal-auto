@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-30T14:31:17+09:00",
+  "updated_at": "2026-12-30T16:01:21+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -544,6 +544,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhjvsXHHDYM",
       "queue_id": "2026-12-30-1300",
       "title": "2026-12-30 13:00 · 연말 점심, 배달 기다리기 지칠 때",
+      "source": "publish_samal.py"
+    },
+    "jPYnLaTpJs": {
+      "url": "https://link.coupang.com/a/jPYnLaTpJs",
+      "label": "로켓프레시, 가격역전",
+      "used_at": "2026-12-30T16:01:21+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhkEUJQFaQM",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhkEVPoFR6n",
+      "queue_id": "2026-12-30-1600",
+      "title": "2026-12-30 16:00 · 같은 재료인데 가격이 다를 때",
       "source": "publish_samal.py"
     }
   }

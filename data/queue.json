@@ -1880,8 +1880,20 @@
       "link_codes": [
         "jPYnLaTpJs"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-29-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-29-auto-refill",
+      "published_at": "2026-12-30T07:01:12Z",
+      "published_at_kst": "2026-12-30T16:01:12+09:00",
+      "post_id": "18004521579053632",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhkEUJQFaQM",
+      "text_chars": 144,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "단위가 100g당 얼마인지로 바꿔서 비교하면 대부분 답이 나옴. 손질된 제품은 버리는 부분이 없어서 조금 비싸도 이득일 때가 있고, 원산지와 중량도 같이 봐야 함. 장 볼 때 가격 제일 꼼꼼히 보는 건 뭐야?\n로켓프레시 가격역전 쪽도 있음 ↓ https://link.coupang.com/a/jPYnLaTpJs",
+      "link_codes_used": [
+        "jPYnLaTpJs"
+      ],
+      "reply_post_id": "17937471693162690",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhkEVPoFR6n"
     },
     {
       "id": "2026-12-30-1730",
