@@ -1965,8 +1965,20 @@
       "link_codes": [
         "jJXY1W7I1A"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-29-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-29-auto-refill",
+      "published_at": "2026-12-30T12:01:11Z",
+      "published_at_kst": "2026-12-30T21:01:11+09:00",
+      "post_id": "18152341882574413",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhkmpJKm0dc",
+      "text_chars": 131,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "원두는 작은 봉지로 사서 개봉 후 2주 안에 마시고, 우유를 안 마시면 두유·오트우유로 바꿔도 괜찮음. 시럽이나 파우더 하나만 있으면 카페 메뉴 흉내 내기 쉬움. 집에서 커피 마시는 편이야?\n로켓프레시 홈카페 쪽도 있음 ↓ https://link.coupang.com/a/jJXY1W7I1A",
+      "link_codes_used": [
+        "jJXY1W7I1A"
+      ],
+      "reply_post_id": "17961660906299112",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhkmqTCm63u"
     },
     {
       "id": "2026-12-31-0700",
