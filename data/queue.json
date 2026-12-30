@@ -1908,8 +1908,20 @@
       "link_codes": [
         "jPX1dTSqTk"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-29-auto-refill"
+      "status": "published",
+      "source": "pickle:2026-12-29-auto-refill",
+      "published_at": "2026-12-30T08:31:26Z",
+      "published_at_kst": "2026-12-30T17:31:26+09:00",
+      "post_id": "18148922785720883",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhkOo5DljqP",
+      "text_chars": 141,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "세일이어도 평소 안 입는 색·패턴이면 대부분 안 입게 됨. 옷장에 있는 것 중 두 가지랑 같이 입을 수 있는지부터 따져보고, 사이즈 표 실측과 반품 조건도 같이 봐야 함. 세일 때 산 옷 중에 안 입은 거 있어?\n쿠팡 단독 패션 기획전(Coupang Only) 쪽도 있음 ↓ https://link.coupang.com/a/jPX1dTSqTk",
+      "link_codes_used": [
+        "jPX1dTSqTk"
+      ],
+      "reply_post_id": "17921314977491426",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhkOqEfliPY"
     },
     {
       "id": "2026-12-30-1900",
