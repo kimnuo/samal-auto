@@ -2245,8 +2245,20 @@
       "link_codes": [
         "jT3SPxR1hc"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)"
+      "status": "published",
+      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)",
+      "published_at": "2026-12-31T12:01:18Z",
+      "published_at_kst": "2026-12-31T21:01:18+09:00",
+      "post_id": "18120705086208501",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhnLc12lVz9",
+      "text_chars": 140,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "기름 묻은 팬은 키친타올로 한 번 닦고 씻으면 싱크대가 덜 미끄러움. 물기까지 닦아 그릇을 엎어 두면 다음날 개운함. 150매 6롤이면 한 달 넘게 쓰고, 뜯어 쓰는 팩이라 보관도 쉬움. 마지막 설거지, 누가 해?\n모나리자 에어볼 키친타올 150매 6개 ↓ https://link.coupang.com/a/jT3SPxR1hc",
+      "link_codes_used": [
+        "jT3SPxR1hc"
+      ],
+      "reply_post_id": "18128551880060961",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhnLeGnFS3b"
     }
   ]
 }

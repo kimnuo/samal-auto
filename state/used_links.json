@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-31T19:01:10+09:00",
+  "updated_at": "2026-12-31T21:01:30+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -664,6 +664,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/Dhm9tABjdEd",
       "queue_id": "2026-12-31-1900",
       "title": "2026-12-31 19:00 · 1월 1일 문 닫는 가게 앞에",
+      "source": "publish_samal.py"
+    },
+    "jT3SPxR1hc": {
+      "url": "https://link.coupang.com/a/jT3SPxR1hc",
+      "label": "모나리자 에어볼 키친타올 150매 6개",
+      "used_at": "2026-12-31T21:01:30+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhnLc12lVz9",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhnLeGnFS3b",
+      "queue_id": "2026-12-31-2100",
+      "title": "2026-12-31 21:00 · 올해 마지막 설거지",
       "source": "publish_samal.py"
     }
   }
