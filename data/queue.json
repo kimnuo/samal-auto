@@ -2133,8 +2133,20 @@
       "link_codes": [
         "jT4ddDkdau"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)"
+      "status": "published",
+      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)",
+      "published_at": "2026-12-31T05:31:16Z",
+      "published_at_kst": "2026-12-31T14:31:16+09:00",
+      "post_id": "18122115074158293",
+      "permalink": "https://www.threads.com/@samal_lab/post/Dhme0gUjdAe",
+      "text_chars": 148,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "물티슈는 가방에 한 팩 넣고 다니면 벤치에 앉았다 일어난 뒤나 간식 먹기 전에 쓰기 좋음. 캡형은 덜 마르고, 100매 10개면 한참 씀. 걷기 나갈 때 가방에 뭐 챙겨?\n본블랑 물티슈 캡형 100매 10개 ↓ https://link.coupang.com/a/jT4ddDkdau",
+      "link_codes_used": [
+        "jT4ddDkdau"
+      ],
+      "reply_post_id": "18364199410174596",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/Dhme1V5DRFp"
     },
     {
       "id": "2026-12-31-1600",
