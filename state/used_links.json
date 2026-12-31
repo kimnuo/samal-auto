@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-31T14:31:30+09:00",
+  "updated_at": "2026-12-31T16:01:58+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -634,6 +634,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/Dhme1V5DRFp",
       "queue_id": "2026-12-31-1430",
       "title": "2026-12-31 14:30 · 새해 걷기, 가방에 한 팩",
+      "source": "publish_samal.py"
+    },
+    "jT4fryFPJ6": {
+      "url": "https://link.coupang.com/a/jT4fryFPJ6",
+      "label": "러그 USB 멀티탭 3구 3500W 1.5m",
+      "used_at": "2026-12-31T16:01:58+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhmpKtBEWzm",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhmpMAkEa_-",
+      "queue_id": "2026-12-31-1600",
+      "title": "2026-12-31 16:00 · 송년 모임 가기 전 체크",
       "source": "publish_samal.py"
     }
   }

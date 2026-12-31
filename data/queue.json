@@ -2161,8 +2161,20 @@
       "link_codes": [
         "jT4fryFPJ6"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)"
+      "status": "published",
+      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)",
+      "published_at": "2026-12-31T07:01:44Z",
+      "published_at_kst": "2026-12-31T16:01:44+09:00",
+      "post_id": "18215459218372304",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhmpKtBEWzm",
+      "text_chars": 155,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "모임 전에 30분만 충전해도 밤새 사진 찍기엔 충분함. 멀티탭을 침대 옆이나 책상에 두면 폰·이어폰·워치를 한 자리에서 충전할 수 있음. 나가기 전에 보조배터리도 챙기고. 오늘 밤 어디서 보내?\n러그 USB 멀티탭 3구 3500W 1.5m ↓ https://link.coupang.com/a/jT4fryFPJ6",
+      "link_codes_used": [
+        "jT4fryFPJ6"
+      ],
+      "reply_post_id": "18025567451956374",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhmpMAkEa_-"
     },
     {
       "id": "2026-12-31-1730",
