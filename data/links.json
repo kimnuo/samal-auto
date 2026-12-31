@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-31T10:01:41+09:00",
+  "updated_at": "2026-12-31T11:30:46+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -1100,7 +1100,7 @@
       "label": "아이시스 무라벨 생수 2L 24개",
       "category": "food",
       "event_id": null,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "needs_landing_check": false,
       "landing_type": "product",
@@ -1110,7 +1110,10 @@
       "price_won_20261230": 14000,
       "note": "2026-12-30 신규 발급 · 쿠팡파트너스 간편 링크(단품) · 302 → /vp/products/8244112543?itemId=27780683633 lptag=AF4412529 pageType=PRODUCT 확인 · 가격 14,000원(12/30 트래커 기준, 로켓배송) · 12/31 11:30 대기열 배정",
       "recyclable": true,
-      "added_at": "2026-12-30T20:35:25+09:00"
+      "added_at": "2026-12-30T20:35:25+09:00",
+      "used_at": "2026-12-31T11:30:46+09:00",
+      "used_in": "2026-12-31-1130",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhmKJMGlGer"
     },
     {
       "code": "jT4bnVwiPs",

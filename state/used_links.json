@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-31T10:01:41+09:00",
+  "updated_at": "2026-12-31T11:30:46+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -604,6 +604,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/Dhl_9d4ja1L",
       "queue_id": "2026-12-31-1000",
       "title": "2026-12-31 10:00 · 해돋이 보러 간다면",
+      "source": "publish_samal.py"
+    },
+    "jT39hIyCIu": {
+      "url": "https://link.coupang.com/a/jT39hIyCIu",
+      "label": "아이시스 무라벨 생수 2L 24개",
+      "used_at": "2026-12-31T11:30:46+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhmKJMGlGer",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhmKJ-IlJfl",
+      "queue_id": "2026-12-31-1130",
+      "title": "2026-12-31 11:30 · 새해 물 마시기 습관",
       "source": "publish_samal.py"
     }
   }

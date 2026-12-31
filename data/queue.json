@@ -2077,8 +2077,20 @@
       "link_codes": [
         "jT39hIyCIu"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)"
+      "status": "published",
+      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)",
+      "published_at": "2026-12-31T02:30:35Z",
+      "published_at_kst": "2026-12-31T11:30:35+09:00",
+      "post_id": "18128167564981162",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhmKJMGlGer",
+      "text_chars": 150,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "시간을 정해 두면 물이 더 마셔짐. 일어나자마자 한 컵, 책상 위에 한 컵, 식사 전 한 컵만 지켜도 하루 반은 채워짐. 생수는 2L 묶음으로 두고 작은 컵에 덜어 마시면 편함. 하루에 물 몇 잔 마셔?\n아이시스 무라벨 생수 2L 24개 ↓ https://link.coupang.com/a/jT39hIyCIu",
+      "link_codes_used": [
+        "jT39hIyCIu"
+      ],
+      "reply_post_id": "18667043236044600",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhmKJ-IlJfl"
     },
     {
       "id": "2026-12-31-1300",
