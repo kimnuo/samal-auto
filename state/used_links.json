@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-31T16:01:58+09:00",
+  "updated_at": "2026-12-31T17:31:26+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -644,6 +644,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhmpMAkEa_-",
       "queue_id": "2026-12-31-1600",
       "title": "2026-12-31 16:00 · 송년 모임 가기 전 체크",
+      "source": "publish_samal.py"
+    },
+    "jT4hBRygRU": {
+      "url": "https://link.coupang.com/a/jT4hBRygRU",
+      "label": "햇반 백미밥 210g 12개",
+      "used_at": "2026-12-31T17:31:26+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhmzaSrlXl0",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhmzbeclQJ5",
+      "queue_id": "2026-12-31-1730",
+      "title": "2026-12-31 17:30 · 집에서 보내는 마지막 밤",
       "source": "publish_samal.py"
     }
   }

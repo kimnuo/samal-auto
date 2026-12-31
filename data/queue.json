@@ -2189,8 +2189,20 @@
       "link_codes": [
         "jT4hBRygRU"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)"
+      "status": "published",
+      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)",
+      "published_at": "2026-12-31T08:31:14Z",
+      "published_at_kst": "2026-12-31T17:31:14+09:00",
+      "post_id": "18123453119519627",
+      "permalink": "https://www.threads.com/@samal_lab/post/DhmzaSrlXl0",
+      "text_chars": 154,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "즉석밥 하나 데워서 김치나 참기름만 올려도 그럴듯한 한 끼가 됨. 전자레인지 2분이면 되니까 카운트다운 직전에 먹기 좋음. 210g 12개면 먹을 만큼 꺼내 두고 남는 건 실온에 두면 됨. 12월 31일 밤, 뭐 먹어?\n햇반 백미밥 210g 12개 ↓ https://link.coupang.com/a/jT4hBRygRU",
+      "link_codes_used": [
+        "jT4hBRygRU"
+      ],
+      "reply_post_id": "18121805315589446",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/DhmzbeclQJ5"
     },
     {
       "id": "2026-12-31-1900",
