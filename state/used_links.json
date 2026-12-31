@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-31T11:30:46+09:00",
+  "updated_at": "2026-12-31T12:48:53+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -614,6 +614,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/DhmKJ-IlJfl",
       "queue_id": "2026-12-31-1130",
       "title": "2026-12-31 11:30 · 새해 물 마시기 습관",
+      "source": "publish_samal.py"
+    },
+    "jT4bnVwiPs": {
+      "url": "https://link.coupang.com/a/jT4bnVwiPs",
+      "label": "짜파게티 140g 5개",
+      "used_at": "2026-12-31T12:48:53+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhmTE0LjSq_",
+      "reply_url": "https://www.threads.com/@samal_lab/post/DhmTGEZjVFS",
+      "queue_id": "2026-12-31-1300",
+      "title": "2026-12-31 13:00 · 연말 마지막 점심",
       "source": "publish_samal.py"
     }
   }

@@ -1,6 +1,6 @@
 {
   "note": "미사용 쿠팡파트너스 링크 풀. status=available 만 자동 교체 후보. 사용 시 publish_samal.py가 status=used 로 바꾼다.",
-  "updated_at": "2026-12-31T11:30:46+09:00",
+  "updated_at": "2026-12-31T12:48:53+09:00",
   "links": [
     {
       "code": "jEBkAjEBno",
@@ -1121,7 +1121,7 @@
       "label": "짜파게티 140g 5개",
       "category": "food",
       "event_id": null,
-      "status": "available",
+      "status": "used",
       "verified_mlp": true,
       "needs_landing_check": false,
       "landing_type": "product",
@@ -1131,7 +1131,10 @@
       "price_won_20261230": 5300,
       "note": "2026-12-30 신규 발급 · 쿠팡파트너스 간편 링크(단품) · 302 → /vp/products/8821592139?itemId=13447261191 lptag=AF4412529 pageType=PRODUCT 확인 · 가격 5,300원(12/30 트래커 기준, 로켓배송) · 12/31 13:00 대기열 배정",
       "recyclable": true,
-      "added_at": "2026-12-30T20:35:25+09:00"
+      "added_at": "2026-12-30T20:35:25+09:00",
+      "used_at": "2026-12-31T12:48:53+09:00",
+      "used_in": "2026-12-31-1300",
+      "post_url": "https://www.threads.com/@samal_lab/post/DhmTE0LjSq_"
     },
     {
       "code": "jT4ddDkdau",
