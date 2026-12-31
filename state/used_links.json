@@ -1,6 +1,6 @@
 {
   "note": "이미 사용한 쿠팡파트너스 단축 링크 코드 — 재사용 금지(중복 원천 차단). publish_samal.py가 발행 성공 시 여기에 추가한다.",
-  "updated_at": "2026-12-31T08:31:57+09:00",
+  "updated_at": "2026-12-31T10:01:41+09:00",
   "links": {
     "jEzT84D2Iu": {
       "url": "https://link.coupang.com/a/jEzT84D2Iu",
@@ -594,6 +594,16 @@
       "reply_url": "https://www.threads.com/@samal_lab/post/Dhl1r8FD0xg",
       "queue_id": "2026-12-31-0830",
       "title": "2026-12-31 08:30 · 새해 첫 이불 빨래",
+      "source": "publish_samal.py"
+    },
+    "jT37AkPMHs": {
+      "url": "https://link.coupang.com/a/jT37AkPMHs",
+      "label": "하루온 포켓형 핫팩 100g 30개",
+      "used_at": "2026-12-31T10:01:41+09:00",
+      "post_url": "https://www.threads.com/@samal_lab/post/Dhl_8dODetY",
+      "reply_url": "https://www.threads.com/@samal_lab/post/Dhl_9d4ja1L",
+      "queue_id": "2026-12-31-1000",
+      "title": "2026-12-31 10:00 · 해돋이 보러 간다면",
       "source": "publish_samal.py"
     }
   }

@@ -2049,8 +2049,20 @@
       "link_codes": [
         "jT37AkPMHs"
       ],
-      "status": "pending",
-      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)"
+      "status": "published",
+      "source": "pickle:2026-12-30-auto-refill (12/31 단품 링크 10건)",
+      "published_at": "2026-12-31T01:01:29Z",
+      "published_at_kst": "2026-12-31T10:01:29+09:00",
+      "post_id": "17960376120316364",
+      "permalink": "https://www.threads.com/@samal_lab/post/Dhl_8dODetY",
+      "text_chars": 160,
+      "disclaimer_auto_inserted": false,
+      "comment_final": "해돋이는 일출 30분 전에 자리를 잡아야 제대로 보임. 핫팩은 겉주머니에 하나, 배 쪽에 하나 붙이면 훨씬 오래 버팀. 바닥에 깔 담요까지 있으면 좋음. 해돋이 보러 가? 집에서 자?\n하루온 포켓형 핫팩 100g 30개 ↓ https://link.coupang.com/a/jT37AkPMHs",
+      "link_codes_used": [
+        "jT37AkPMHs"
+      ],
+      "reply_post_id": "18057104738818645",
+      "reply_permalink": "https://www.threads.com/@samal_lab/post/Dhl_9d4ja1L"
     },
     {
       "id": "2026-12-31-1130",
